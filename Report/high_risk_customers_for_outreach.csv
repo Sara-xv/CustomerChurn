@@ -1,0 +1,1896 @@
+customerID,risk_score,risk_tier,Contract,tenure,OnlineSecurity,TechSupport,PaymentMethod,MonthlyCharges,Churn
+4078-SAYYN,5,High risk,Month-to-month,11,No,No,Electronic check,100.75,Yes
+6229-LSCKB,5,High risk,Month-to-month,6,No,No,Electronic check,79.7,No
+5392-AKEMH,5,High risk,Month-to-month,12,No,No,Electronic check,45.05,No
+5868-YWPDW,5,High risk,Month-to-month,6,No,No,Electronic check,84.2,Yes
+7760-OYPDY,5,High risk,Month-to-month,2,No,No,Electronic check,80.65,Yes
+5919-TMRGD,5,High risk,Month-to-month,1,No,No,Electronic check,79.35,Yes
+6047-YHPVI,5,High risk,Month-to-month,5,No,No,Electronic check,69.7,Yes
+5698-BQJOH,5,High risk,Month-to-month,9,No,No,Electronic check,94.4,Yes
+2372-HWUHI,5,High risk,Month-to-month,2,No,No,Electronic check,44.35,Yes
+9305-CDSKC,5,High risk,Month-to-month,8,No,No,Electronic check,99.65,Yes
+5561-NWEVX,5,High risk,Month-to-month,2,No,No,Electronic check,79.2,Yes
+0404-SWRVG,5,High risk,Month-to-month,3,No,No,Electronic check,74.4,Yes
+3091-FYHKI,5,High risk,Month-to-month,1,No,No,Electronic check,35.45,Yes
+1285-OKIPP,5,High risk,Month-to-month,1,No,No,Electronic check,79.9,Yes
+2135-RXIHG,5,High risk,Month-to-month,1,No,No,Electronic check,45.65,Yes
+4482-EWFMI,5,High risk,Month-to-month,2,No,No,Electronic check,69.7,No
+0094-OIFMO,5,High risk,Month-to-month,11,No,No,Electronic check,95.0,Yes
+1024-GUALD,5,High risk,Month-to-month,1,No,No,Electronic check,24.8,Yes
+2472-OVKUP,5,High risk,Month-to-month,6,No,No,Electronic check,91.0,Yes
+7273-TEFQD,5,High risk,Month-to-month,3,No,No,Electronic check,41.15,Yes
+4195-NZGTA,5,High risk,Month-to-month,1,No,No,Electronic check,25.25,No
+9408-SSNVZ,5,High risk,Month-to-month,4,No,No,Electronic check,70.15,Yes
+4629-NRXKX,5,High risk,Month-to-month,2,No,No,Electronic check,70.4,Yes
+9514-JDSKI,5,High risk,Month-to-month,1,No,No,Electronic check,40.2,Yes
+1173-XZPYF,5,High risk,Month-to-month,11,No,No,Electronic check,89.2,No
+1447-GIQMR,5,High risk,Month-to-month,1,No,No,Electronic check,69.15,Yes
+0674-EYYZV,5,High risk,Month-to-month,1,No,No,Electronic check,54.65,No
+0872-NXJYS,5,High risk,Month-to-month,9,No,No,Electronic check,79.55,Yes
+3798-EPWRR,5,High risk,Month-to-month,2,No,No,Electronic check,43.95,No
+1389-CXMLU,5,High risk,Month-to-month,3,No,No,Electronic check,91.05,Yes
+6230-BSUXY,5,High risk,Month-to-month,1,No,No,Electronic check,85.0,Yes
+4566-NECEV,5,High risk,Month-to-month,5,No,No,Electronic check,96.55,No
+2737-WFVYW,5,High risk,Month-to-month,2,No,No,Electronic check,45.25,Yes
+1596-OQSPS,5,High risk,Month-to-month,11,No,No,Electronic check,51.1,No
+0685-MLYYM,5,High risk,Month-to-month,2,No,No,Electronic check,70.75,Yes
+6994-KERXL,5,High risk,Month-to-month,4,No,No,Electronic check,55.9,No
+2180-DXNEG,5,High risk,Month-to-month,12,No,No,Electronic check,96.0,Yes
+2856-HYAPG,5,High risk,Month-to-month,1,No,No,Electronic check,68.65,Yes
+7660-HDPJV,5,High risk,Month-to-month,1,No,No,Electronic check,69.2,Yes
+4919-MOAVT,5,High risk,Month-to-month,3,No,No,Electronic check,69.65,Yes
+8098-LLAZX,5,High risk,Month-to-month,4,No,No,Electronic check,95.45,Yes
+8705-WZCYL,5,High risk,Month-to-month,1,No,No,Electronic check,44.8,No
+5583-SXDAG,5,High risk,Month-to-month,1,No,No,Electronic check,70.0,Yes
+3488-PGMQJ,5,High risk,Month-to-month,8,No,No,Electronic check,74.5,Yes
+4847-TAJYI,5,High risk,Month-to-month,6,No,No,Electronic check,89.35,No
+2034-GDRCN,5,High risk,Month-to-month,2,No,No,Electronic check,90.4,Yes
+2799-ARNLO,5,High risk,Month-to-month,5,No,No,Electronic check,69.35,No
+7563-BIUPC,5,High risk,Month-to-month,5,No,No,Electronic check,80.6,Yes
+5804-LEPIM,5,High risk,Month-to-month,2,No,No,Electronic check,70.35,Yes
+0122-OAHPZ,5,High risk,Month-to-month,7,No,No,Electronic check,73.85,Yes
+0021-IKXGC,5,High risk,Month-to-month,1,No,No,Electronic check,72.1,No
+7729-JTEEC,5,High risk,Month-to-month,2,No,No,Electronic check,44.5,No
+5909-ECHUI,5,High risk,Month-to-month,1,No,No,Electronic check,56.25,Yes
+9248-OJYKK,5,High risk,Month-to-month,1,No,No,Electronic check,76.45,Yes
+6339-YPSAH,5,High risk,Month-to-month,9,No,No,Electronic check,73.8,No
+6969-MVBAI,5,High risk,Month-to-month,9,No,No,Electronic check,90.1,No
+1031-IIDEO,5,High risk,Month-to-month,1,No,No,Electronic check,70.85,Yes
+1925-TIBLE,5,High risk,Month-to-month,7,No,No,Electronic check,86.5,Yes
+7242-QZLXF,5,High risk,Month-to-month,1,No,No,Electronic check,25.3,Yes
+8344-WFMFH,5,High risk,Month-to-month,9,No,No,Electronic check,50.1,No
+6457-USBER,5,High risk,Month-to-month,1,No,No,Electronic check,80.8,Yes
+3398-FSHON,5,High risk,Month-to-month,12,No,No,Electronic check,91.3,Yes
+3319-DWOEP,5,High risk,Month-to-month,6,No,No,Electronic check,95.75,Yes
+4415-IJZTP,5,High risk,Month-to-month,1,No,No,Electronic check,74.5,Yes
+5419-JPRRN,5,High risk,Month-to-month,1,No,No,Electronic check,101.45,Yes
+5119-NZPTV,5,High risk,Month-to-month,2,No,No,Electronic check,70.1,No
+6608-QQLVK,5,High risk,Month-to-month,1,No,No,Electronic check,50.5,Yes
+3551-HUAZH,5,High risk,Month-to-month,1,No,No,Electronic check,74.4,Yes
+6110-OHIHY,5,High risk,Month-to-month,3,No,No,Electronic check,79.25,Yes
+8413-VONUO,5,High risk,Month-to-month,2,No,No,Electronic check,95.65,Yes
+9494-MRNYX,5,High risk,Month-to-month,10,No,No,Electronic check,75.05,No
+9223-UCPVT,5,High risk,Month-to-month,1,No,No,Electronic check,94.4,Yes
+0220-EBGCE,5,High risk,Month-to-month,2,No,No,Electronic check,85.85,Yes
+2754-VDLTR,5,High risk,Month-to-month,10,No,No,Electronic check,95.2,Yes
+0488-GSLFR,5,High risk,Month-to-month,1,No,No,Electronic check,69.5,Yes
+9728-FTTVZ,5,High risk,Month-to-month,1,No,No,Electronic check,69.2,Yes
+7254-IQWOZ,5,High risk,Month-to-month,1,No,No,Electronic check,69.65,Yes
+0742-NXBGR,5,High risk,Month-to-month,1,No,No,Electronic check,82.3,Yes
+4342-HENTK,5,High risk,Month-to-month,2,No,No,Electronic check,70.65,Yes
+0616-ATFGB,5,High risk,Month-to-month,1,No,No,Electronic check,25.05,Yes
+6876-ADESB,5,High risk,Month-to-month,1,No,No,Electronic check,48.95,Yes
+9332-GYWLO,5,High risk,Month-to-month,6,No,No,Electronic check,54.85,No
+1963-SVUCV,5,High risk,Month-to-month,1,No,No,Electronic check,45.3,Yes
+4115-NZRKS,5,High risk,Month-to-month,7,No,No,Electronic check,89.15,No
+0259-GBZSH,5,High risk,Month-to-month,2,No,No,Electronic check,85.65,Yes
+5168-MSWXT,5,High risk,Month-to-month,8,No,No,Electronic check,94.75,No
+5522-JBWMO,5,High risk,Month-to-month,1,No,No,Electronic check,44.0,No
+0224-RLWWD,5,High risk,Month-to-month,2,No,No,Electronic check,44.3,No
+0334-GDDSO,5,High risk,Month-to-month,3,No,No,Electronic check,81.35,Yes
+3583-EKAPL,5,High risk,Month-to-month,1,No,No,Electronic check,55.0,Yes
+8734-DKSTZ,5,High risk,Month-to-month,10,No,No,Electronic check,85.95,No
+8229-MYEJZ,5,High risk,Month-to-month,10,No,No,Electronic check,51.2,No
+1452-VOQCH,5,High risk,Month-to-month,1,No,No,Electronic check,75.1,No
+0880-TKATG,5,High risk,Month-to-month,4,No,No,Electronic check,101.15,Yes
+3811-VBYBZ,5,High risk,Month-to-month,7,No,No,Electronic check,99.8,Yes
+5442-BHQNG,5,High risk,Month-to-month,2,No,No,Electronic check,70.35,No
+0754-UKWQP,5,High risk,Month-to-month,2,No,No,Electronic check,95.85,Yes
+8878-HMWBV,5,High risk,Month-to-month,3,No,No,Electronic check,49.15,Yes
+7823-JSOAG,5,High risk,Month-to-month,3,No,No,Electronic check,74.5,No
+1977-STDKI,5,High risk,Month-to-month,1,No,No,Electronic check,73.0,Yes
+0328-GRPMV,5,High risk,Month-to-month,1,No,No,Electronic check,70.1,Yes
+3422-GALYP,5,High risk,Month-to-month,2,No,No,Electronic check,79.45,No
+9250-WYPLL,5,High risk,Month-to-month,5,No,No,Electronic check,75.55,Yes
+0702-PGIBZ,5,High risk,Month-to-month,4,No,No,Electronic check,101.7,Yes
+7493-TPUWZ,5,High risk,Month-to-month,1,No,No,Electronic check,79.15,Yes
+8752-STIVR,5,High risk,Month-to-month,4,No,No,Electronic check,79.0,Yes
+8884-ADFVN,5,High risk,Month-to-month,7,No,No,Electronic check,101.95,Yes
+2720-WGKHP,5,High risk,Month-to-month,2,No,No,Electronic check,94.0,Yes
+5956-VKDTT,5,High risk,Month-to-month,5,No,No,Electronic check,74.35,Yes
+6705-LXORM,5,High risk,Month-to-month,5,No,No,Electronic check,70.05,No
+9399-APLBT,5,High risk,Month-to-month,1,No,No,Electronic check,74.7,Yes
+5949-XIKAE,5,High risk,Month-to-month,8,No,No,Electronic check,83.55,Yes
+2501-XWWTZ,5,High risk,Month-to-month,11,No,No,Electronic check,70.2,No
+6235-VDHOM,5,High risk,Month-to-month,5,No,No,Electronic check,28.45,Yes
+6543-CPZMK,5,High risk,Month-to-month,9,No,No,Electronic check,29.95,Yes
+4234-XTNEA,5,High risk,Month-to-month,2,No,No,Electronic check,79.95,No
+9282-IZGQK,5,High risk,Month-to-month,1,No,No,Electronic check,85.0,Yes
+5348-CAGXB,5,High risk,Month-to-month,12,No,No,Electronic check,89.55,No
+8270-RKSAP,5,High risk,Month-to-month,9,No,No,Electronic check,70.5,No
+2865-TCHJW,5,High risk,Month-to-month,4,No,No,Electronic check,89.2,Yes
+5192-EBGOV,5,High risk,Month-to-month,1,No,No,Electronic check,85.7,Yes
+8650-RHRKE,5,High risk,Month-to-month,4,No,No,Electronic check,29.65,Yes
+6218-KNUBD,5,High risk,Month-to-month,6,No,No,Electronic check,59.45,No
+3627-FCRDW,5,High risk,Month-to-month,9,No,No,Electronic check,71.0,Yes
+0644-OQMDK,5,High risk,Month-to-month,4,No,No,Electronic check,70.65,No
+2868-MZAGQ,5,High risk,Month-to-month,1,No,No,Electronic check,79.25,Yes
+6379-RXJRQ,5,High risk,Month-to-month,10,No,No,Electronic check,70.1,Yes
+7153-OANIO,5,High risk,Month-to-month,1,No,No,Electronic check,69.95,Yes
+6521-YYTYI,5,High risk,Month-to-month,1,No,No,Electronic check,93.3,Yes
+1260-TTRXI,5,High risk,Month-to-month,4,No,No,Electronic check,54.3,Yes
+2867-UIMSS,5,High risk,Month-to-month,1,No,No,Electronic check,80.5,Yes
+5685-IIXLY,5,High risk,Month-to-month,5,No,No,Electronic check,83.6,Yes
+2446-BEGGB,5,High risk,Month-to-month,6,No,No,Electronic check,98.25,Yes
+2575-GFSOE,5,High risk,Month-to-month,7,No,No,Electronic check,69.0,Yes
+9681-OXGVC,5,High risk,Month-to-month,5,No,No,Electronic check,100.5,Yes
+7538-GWHML,5,High risk,Month-to-month,2,No,No,Electronic check,69.65,Yes
+0195-IESCP,5,High risk,Month-to-month,10,No,No,Electronic check,85.25,Yes
+5644-PDMZC,5,High risk,Month-to-month,2,No,No,Electronic check,89.5,Yes
+4952-YSOGZ,5,High risk,Month-to-month,4,No,No,Electronic check,85.95,Yes
+1589-AGTLK,5,High risk,Month-to-month,3,No,No,Electronic check,45.35,Yes
+0822-GAVAP,5,High risk,Month-to-month,2,No,No,Electronic check,34.7,Yes
+1448-PWKYE,5,High risk,Month-to-month,1,No,No,Electronic check,80.0,Yes
+8372-JUXUI,5,High risk,Month-to-month,1,No,No,Electronic check,74.35,Yes
+6778-YSNIH,5,High risk,Month-to-month,2,No,No,Electronic check,59.0,No
+5896-NPFWW,5,High risk,Month-to-month,3,No,No,Electronic check,50.15,Yes
+1689-YQBYY,5,High risk,Month-to-month,12,No,No,Electronic check,76.6,No
+2080-GKCWQ,5,High risk,Month-to-month,2,No,No,Electronic check,74.95,No
+3462-BJQQA,5,High risk,Month-to-month,6,No,No,Electronic check,89.75,No
+3727-RJMEO,5,High risk,Month-to-month,6,No,No,Electronic check,82.85,Yes
+3945-GFWQL,5,High risk,Month-to-month,12,No,No,Electronic check,44.55,Yes
+3797-VTIDR,5,High risk,Month-to-month,1,No,No,Electronic check,23.45,Yes
+9605-WGJVW,5,High risk,Month-to-month,1,No,No,Electronic check,70.2,No
+6599-SFQVE,5,High risk,Month-to-month,6,No,No,Electronic check,55.0,No
+4884-ZTHVF,5,High risk,Month-to-month,8,No,No,Electronic check,87.1,No
+5349-IECLD,5,High risk,Month-to-month,2,No,No,Electronic check,94.95,Yes
+1628-BIZYP,5,High risk,Month-to-month,1,No,No,Electronic check,85.0,No
+3063-QFSZL,5,High risk,Month-to-month,1,No,No,Electronic check,55.4,Yes
+8775-LHDJH,5,High risk,Month-to-month,1,No,No,Electronic check,90.6,Yes
+4192-GORJT,5,High risk,Month-to-month,5,No,No,Electronic check,94.45,Yes
+6496-SLWHQ,5,High risk,Month-to-month,3,No,No,Electronic check,105.0,Yes
+4844-JJWUY,5,High risk,Month-to-month,1,No,No,Electronic check,86.0,Yes
+3538-WZPHD,5,High risk,Month-to-month,3,No,No,Electronic check,29.6,Yes
+5567-WSELE,5,High risk,Month-to-month,3,No,No,Electronic check,94.6,Yes
+5383-MMTWC,5,High risk,Month-to-month,8,No,No,Electronic check,84.0,Yes
+7240-ETPTR,5,High risk,Month-to-month,9,No,No,Electronic check,48.75,Yes
+2202-CUYXZ,5,High risk,Month-to-month,1,No,No,Electronic check,84.85,Yes
+2862-PFNIK,5,High risk,Month-to-month,1,No,No,Electronic check,24.7,No
+4143-OOBWZ,5,High risk,Month-to-month,5,No,No,Electronic check,81.3,Yes
+7314-OXENN,5,High risk,Month-to-month,2,No,No,Electronic check,82.0,Yes
+0322-CHQRU,5,High risk,Month-to-month,2,No,No,Electronic check,45.35,Yes
+6786-OBWQR,5,High risk,Month-to-month,5,No,No,Electronic check,80.85,No
+1820-TQVEV,5,High risk,Month-to-month,1,No,No,Electronic check,69.55,Yes
+7379-POKDZ,5,High risk,Month-to-month,3,No,No,Electronic check,70.3,Yes
+9944-HKVVB,5,High risk,Month-to-month,3,No,No,Electronic check,95.1,Yes
+3138-BKYAV,5,High risk,Month-to-month,6,No,No,Electronic check,85.35,Yes
+0970-ETWGE,5,High risk,Month-to-month,1,No,No,Electronic check,89.55,Yes
+9231-ZJYAM,5,High risk,Month-to-month,4,No,No,Electronic check,78.85,Yes
+3027-ZTDHO,5,High risk,Month-to-month,1,No,No,Electronic check,89.9,Yes
+2207-NHRJK,5,High risk,Month-to-month,1,No,No,Electronic check,50.8,Yes
+1363-TXLSL,5,High risk,Month-to-month,1,No,No,Electronic check,70.3,Yes
+4815-GBTCD,5,High risk,Month-to-month,4,No,No,Electronic check,25.15,No
+4548-SDBKE,5,High risk,Month-to-month,5,No,No,Electronic check,85.2,Yes
+4581-SSPWD,5,High risk,Month-to-month,3,No,No,Electronic check,75.8,Yes
+3370-HXOPH,5,High risk,Month-to-month,3,No,No,Electronic check,76.1,No
+3422-LYEPQ,5,High risk,Month-to-month,1,No,No,Electronic check,71.0,Yes
+2642-DTVCO,5,High risk,Month-to-month,9,No,No,Electronic check,85.05,Yes
+0374-IOEGQ,5,High risk,Month-to-month,3,No,No,Electronic check,44.6,No
+4361-JEIVL,5,High risk,Month-to-month,1,No,No,Electronic check,44.4,Yes
+4550-EVXNY,5,High risk,Month-to-month,1,No,No,Electronic check,69.65,Yes
+2968-SSGAA,5,High risk,Month-to-month,10,No,No,Electronic check,100.6,Yes
+2969-QWUBZ,5,High risk,Month-to-month,2,No,No,Electronic check,51.4,No
+2077-MPJQO,5,High risk,Month-to-month,7,No,No,Electronic check,75.4,No
+3244-DCJWY,5,High risk,Month-to-month,1,No,No,Electronic check,70.25,Yes
+9444-JTXHZ,5,High risk,Month-to-month,1,No,No,Electronic check,76.2,Yes
+9752-ZNQUT,5,High risk,Month-to-month,1,No,No,Electronic check,48.6,No
+7638-QVMVY,5,High risk,Month-to-month,7,No,No,Electronic check,79.0,Yes
+8903-XEBGX,5,High risk,Month-to-month,2,No,No,Electronic check,55.3,No
+5229-PRWKT,5,High risk,Month-to-month,8,No,No,Electronic check,86.55,Yes
+3841-CONLJ,5,High risk,Month-to-month,1,No,No,Electronic check,35.0,No
+5399-ZIMKF,5,High risk,Month-to-month,5,No,No,Electronic check,74.65,No
+4871-JTKJF,5,High risk,Month-to-month,1,No,No,Electronic check,69.65,Yes
+1415-YFWLT,5,High risk,Month-to-month,1,No,No,Electronic check,89.3,Yes
+5196-SGOAK,5,High risk,Month-to-month,1,No,No,Electronic check,75.7,Yes
+4537-DKTAL,5,High risk,Month-to-month,2,No,No,Electronic check,45.55,No
+6108-OQZDQ,5,High risk,Month-to-month,4,No,No,Electronic check,97.95,Yes
+9611-CTWIH,5,High risk,Month-to-month,3,No,No,Electronic check,89.45,Yes
+9633-XQABV,5,High risk,Month-to-month,3,No,No,Electronic check,70.25,No
+4750-ZRXIU,5,High risk,Month-to-month,4,No,No,Electronic check,84.6,Yes
+6630-UJZMY,5,High risk,Month-to-month,4,No,No,Electronic check,83.25,No
+3908-BLSYF,5,High risk,Month-to-month,6,No,No,Electronic check,83.9,Yes
+2123-AGEEN,5,High risk,Month-to-month,7,No,No,Electronic check,84.35,No
+9227-LUNBG,5,High risk,Month-to-month,1,No,No,Electronic check,24.6,Yes
+1907-UBQFC,5,High risk,Month-to-month,10,No,No,Electronic check,72.85,Yes
+6513-EECDB,5,High risk,Month-to-month,1,No,No,Electronic check,73.55,Yes
+7074-IEVOJ,5,High risk,Month-to-month,3,No,No,Electronic check,79.4,Yes
+5875-YPQFJ,5,High risk,Month-to-month,1,No,No,Electronic check,69.9,Yes
+5879-SESNB,5,High risk,Month-to-month,11,No,No,Electronic check,75.25,No
+8584-KMVXD,5,High risk,Month-to-month,8,No,No,Electronic check,75.6,No
+3158-MOERK,5,High risk,Month-to-month,2,No,No,Electronic check,96.0,Yes
+7294-TMAOP,5,High risk,Month-to-month,1,No,No,Electronic check,90.55,Yes
+5550-VFRLC,5,High risk,Month-to-month,1,No,No,Electronic check,69.85,Yes
+4614-NUVZD,5,High risk,Month-to-month,1,No,No,Electronic check,81.1,Yes
+6918-UMQCG,5,High risk,Month-to-month,5,No,No,Electronic check,80.2,No
+5393-RXQSZ,5,High risk,Month-to-month,1,No,No,Electronic check,79.6,Yes
+7228-OMTPN,5,High risk,Month-to-month,4,No,No,Electronic check,88.45,Yes
+1320-HTRDR,5,High risk,Month-to-month,3,No,No,Electronic check,75.5,Yes
+9334-GWGOW,5,High risk,Month-to-month,7,No,No,Electronic check,74.85,No
+2657-VPXTA,5,High risk,Month-to-month,10,No,No,Electronic check,88.85,No
+7932-WPTDS,5,High risk,Month-to-month,1,No,No,Electronic check,24.8,Yes
+7394-FKDNK,5,High risk,Month-to-month,9,No,No,Electronic check,89.45,Yes
+8473-VUVJN,5,High risk,Month-to-month,1,No,No,Electronic check,73.65,Yes
+0727-IWKVK,5,High risk,Month-to-month,9,No,No,Electronic check,79.9,Yes
+2506-TNFCO,5,High risk,Month-to-month,1,No,No,Electronic check,69.55,Yes
+6437-UKHMV,5,High risk,Month-to-month,7,No,No,Electronic check,79.7,Yes
+4912-PIGUY,5,High risk,Month-to-month,1,No,No,Electronic check,84.6,No
+8990-ZXLSU,5,High risk,Month-to-month,9,No,No,Electronic check,69.05,No
+0804-XBFBV,5,High risk,Month-to-month,11,No,No,Electronic check,25.2,No
+0196-VULGZ,5,High risk,Month-to-month,6,No,No,Electronic check,84.35,Yes
+1976-CFOCS,5,High risk,Month-to-month,1,No,No,Electronic check,46.0,Yes
+4145-UQXUQ,5,High risk,Month-to-month,8,No,No,Electronic check,92.1,Yes
+8603-IJWDN,5,High risk,Month-to-month,1,No,No,Electronic check,86.6,Yes
+1374-DMZUI,5,High risk,Month-to-month,4,No,No,Electronic check,94.3,Yes
+8357-EQXFO,5,High risk,Month-to-month,7,No,No,Electronic check,95.35,Yes
+4065-JJAVA,5,High risk,Month-to-month,1,No,No,Electronic check,49.5,No
+8242-SOQUO,5,High risk,Month-to-month,5,No,No,Electronic check,84.7,No
+4822-RVYBB,5,High risk,Month-to-month,8,No,No,Electronic check,100.6,Yes
+7439-DKZTW,5,High risk,Month-to-month,1,No,No,Electronic check,80.55,No
+5669-SRAIP,5,High risk,Month-to-month,5,No,No,Electronic check,39.5,Yes
+6941-PMGEP,5,High risk,Month-to-month,5,No,No,Electronic check,80.0,Yes
+0781-LKXBR,5,High risk,Month-to-month,9,No,No,Electronic check,100.5,Yes
+5543-QDCRY,5,High risk,Month-to-month,4,No,No,Electronic check,56.4,No
+0455-XFASS,5,High risk,Month-to-month,3,No,No,Electronic check,69.55,No
+9878-TNQGW,5,High risk,Month-to-month,2,No,No,Electronic check,80.95,Yes
+3049-SOLAY,5,High risk,Month-to-month,3,No,No,Electronic check,95.2,Yes
+3317-HRTNN,5,High risk,Month-to-month,5,No,No,Electronic check,45.7,Yes
+8058-INTPH,5,High risk,Month-to-month,1,No,No,Electronic check,79.65,Yes
+9689-PTNPG,5,High risk,Month-to-month,2,No,No,Electronic check,80.25,Yes
+1941-HOSAM,5,High risk,Month-to-month,1,No,No,Electronic check,90.1,No
+2082-CEFLT,5,High risk,Month-to-month,1,No,No,Electronic check,45.6,Yes
+2379-ENZGV,5,High risk,Month-to-month,6,No,No,Electronic check,84.85,Yes
+4273-MBHYA,5,High risk,Month-to-month,1,No,No,Electronic check,89.35,No
+6168-WFVVF,5,High risk,Month-to-month,3,No,No,Electronic check,70.3,Yes
+8065-YKXKD,5,High risk,Month-to-month,10,No,No,Electronic check,74.75,Yes
+7450-NWRTR,5,High risk,Month-to-month,12,No,No,Electronic check,99.45,Yes
+5376-DEQCP,5,High risk,Month-to-month,1,No,No,Electronic check,70.6,Yes
+5673-FSSMF,5,High risk,Month-to-month,1,No,No,Electronic check,60.15,Yes
+7363-QTBIW,5,High risk,Month-to-month,9,No,No,Electronic check,79.75,No
+0841-NULXI,5,High risk,Month-to-month,1,No,No,Electronic check,35.55,Yes
+6077-BDPXA,5,High risk,Month-to-month,3,No,No,Electronic check,70.15,No
+5494-HECPR,5,High risk,Month-to-month,1,No,No,Electronic check,80.25,Yes
+4086-YQSNZ,5,High risk,Month-to-month,3,No,No,Electronic check,80.4,Yes
+1579-KLYDT,5,High risk,Month-to-month,7,No,No,Electronic check,90.45,Yes
+6789-HJBWG,5,High risk,Month-to-month,12,No,No,Electronic check,49.4,No
+6358-LYNGM,5,High risk,Month-to-month,1,No,No,Electronic check,74.9,Yes
+6993-OHLXR,5,High risk,Month-to-month,2,No,No,Electronic check,68.95,Yes
+4291-SHSBH,5,High risk,Month-to-month,7,No,No,Electronic check,69.55,No
+9897-KXHCM,5,High risk,Month-to-month,3,No,No,Electronic check,80.3,Yes
+1618-CFHME,5,High risk,Month-to-month,2,No,No,Electronic check,75.9,Yes
+8382-SHQEH,5,High risk,Month-to-month,8,No,No,Electronic check,84.9,Yes
+8062-YBDOE,5,High risk,Month-to-month,1,No,No,Electronic check,69.65,Yes
+6000-APYLU,5,High risk,Month-to-month,9,No,No,Electronic check,80.8,Yes
+2480-SQIOB,5,High risk,Month-to-month,4,No,No,Electronic check,44.8,No
+1981-INRFU,5,High risk,Month-to-month,2,No,No,Electronic check,79.75,Yes
+3776-EKTKM,5,High risk,Month-to-month,1,No,No,Electronic check,36.45,Yes
+6907-FLBER,5,High risk,Month-to-month,1,No,No,Electronic check,54.3,No
+9530-EHPOH,5,High risk,Month-to-month,11,No,No,Electronic check,53.75,Yes
+0345-HKJVM,5,High risk,Month-to-month,6,No,No,Electronic check,89.3,Yes
+4060-LDNLU,5,High risk,Month-to-month,7,No,No,Electronic check,96.2,No
+0302-JOIVN,5,High risk,Month-to-month,8,No,No,Electronic check,101.15,Yes
+3338-CVVEH,5,High risk,Month-to-month,12,No,No,Electronic check,94.55,No
+8780-IXSTS,5,High risk,Month-to-month,6,No,No,Electronic check,90.1,Yes
+8258-GSTJK,5,High risk,Month-to-month,3,No,No,Electronic check,77.0,Yes
+9940-RHLFB,5,High risk,Month-to-month,1,No,No,Electronic check,75.3,Yes
+5429-LWCMV,5,High risk,Month-to-month,12,No,No,Electronic check,89.15,No
+4713-LZDRV,5,High risk,Month-to-month,2,No,No,Electronic check,79.6,Yes
+7354-OIJLX,5,High risk,Month-to-month,9,No,No,Electronic check,75.85,No
+1602-IJQQE,5,High risk,Month-to-month,4,No,No,Electronic check,75.35,Yes
+0277-BKSQP,5,High risk,Month-to-month,8,No,No,Electronic check,54.4,No
+5928-QLDHB,5,High risk,Month-to-month,9,No,No,Electronic check,76.25,No
+9840-EFJQB,5,High risk,Month-to-month,1,No,No,Electronic check,74.35,No
+8541-QVFKM,5,High risk,Month-to-month,8,No,No,Electronic check,73.5,No
+4759-TRPLW,5,High risk,Month-to-month,1,No,No,Electronic check,70.4,Yes
+2982-VPSGI,5,High risk,Month-to-month,11,No,No,Electronic check,94.0,Yes
+2612-RRIDN,5,High risk,Month-to-month,4,No,No,Electronic check,81.0,Yes
+7577-SWIFR,5,High risk,Month-to-month,1,No,No,Electronic check,89.25,No
+1078-TDCRN,5,High risk,Month-to-month,3,No,No,Electronic check,30.75,No
+3797-FKOGQ,5,High risk,Month-to-month,11,No,No,Electronic check,86.2,No
+9134-CEQMF,5,High risk,Month-to-month,7,No,No,Electronic check,89.5,Yes
+5835-BEQEU,5,High risk,Month-to-month,3,No,No,Electronic check,76.95,Yes
+5552-ZNFSJ,5,High risk,Month-to-month,1,No,No,Electronic check,45.3,Yes
+7595-EUIVN,5,High risk,Month-to-month,1,No,No,Electronic check,75.8,Yes
+2026-TGDHM,5,High risk,Month-to-month,7,No,No,Electronic check,79.3,Yes
+6625-UTXEW,5,High risk,Month-to-month,12,No,No,Electronic check,51.25,No
+1184-PJVDB,5,High risk,Month-to-month,10,No,No,Electronic check,79.95,Yes
+5027-XWQHA,5,High risk,Month-to-month,6,No,No,Electronic check,44.75,Yes
+6198-ZFIOJ,5,High risk,Month-to-month,5,No,No,Electronic check,75.6,No
+4566-QVRRW,5,High risk,Month-to-month,11,No,No,Electronic check,44.05,Yes
+0411-EZJZE,5,High risk,Month-to-month,3,No,No,Electronic check,60.25,No
+7851-WZEKY,5,High risk,Month-to-month,2,No,No,Electronic check,95.15,Yes
+7206-GZCDC,5,High risk,Month-to-month,1,No,No,Electronic check,69.25,Yes
+1768-ZAIFU,5,High risk,Month-to-month,1,No,No,Electronic check,25.2,Yes
+3420-YJLQT,5,High risk,Month-to-month,2,No,No,Electronic check,79.55,No
+5378-IKEEG,5,High risk,Month-to-month,1,No,No,Electronic check,35.75,Yes
+2718-GAXQD,5,High risk,Month-to-month,4,No,No,Electronic check,46.0,Yes
+2626-URJFX,5,High risk,Month-to-month,4,No,No,Electronic check,50.9,Yes
+6892-EZDTG,5,High risk,Month-to-month,4,No,No,Electronic check,91.65,Yes
+9725-SCPZG,5,High risk,Month-to-month,1,No,No,Electronic check,90.85,Yes
+9239-ZBZZV,5,High risk,Month-to-month,6,No,No,Electronic check,47.95,Yes
+4855-SNKMY,5,High risk,Month-to-month,1,No,No,Electronic check,44.1,Yes
+4816-JBHOV,5,High risk,Month-to-month,2,No,No,Electronic check,44.7,Yes
+1867-BDVFH,5,High risk,Month-to-month,11,No,No,Electronic check,74.35,Yes
+6653-CBBOM,5,High risk,Month-to-month,1,No,No,Electronic check,70.3,Yes
+7326-RIGQZ,5,High risk,Month-to-month,6,No,No,Electronic check,69.8,No
+3247-ZVOUO,5,High risk,Month-to-month,10,No,No,Electronic check,85.55,Yes
+7943-RQCHR,5,High risk,Month-to-month,9,No,No,Electronic check,94.75,Yes
+3249-ZPQRG,5,High risk,Month-to-month,4,No,No,Electronic check,78.45,Yes
+2568-BRGYX,5,High risk,Month-to-month,4,No,No,Electronic check,70.2,Yes
+6567-HOOPW,5,High risk,Month-to-month,1,No,No,Electronic check,79.2,Yes
+8445-DNBAE,5,High risk,Month-to-month,1,No,No,Electronic check,50.05,No
+2373-NTKOD,5,High risk,Month-to-month,8,No,No,Electronic check,66.25,No
+6960-HVYXR,5,High risk,Month-to-month,1,No,No,Electronic check,76.0,Yes
+7024-OHCCK,5,High risk,Month-to-month,2,No,No,Electronic check,93.85,Yes
+7767-UXAGJ,5,High risk,Month-to-month,1,No,No,Electronic check,50.45,Yes
+9546-CQJSU,5,High risk,Month-to-month,2,No,No,Electronic check,91.4,Yes
+2055-PDADH,5,High risk,Month-to-month,3,No,No,Electronic check,70.4,Yes
+9300-AGZNL,5,High risk,Month-to-month,1,No,No,Electronic check,94.0,Yes
+3389-YGYAI,5,High risk,Month-to-month,8,No,No,Electronic check,105.5,Yes
+8404-GFGCZ,5,High risk,Month-to-month,4,No,No,Electronic check,65.6,No
+5134-IKDAY,5,High risk,Month-to-month,1,No,No,Electronic check,69.8,Yes
+3721-CNEYS,5,High risk,Month-to-month,2,No,No,Electronic check,70.95,Yes
+1355-KUSBG,5,High risk,Month-to-month,7,No,No,Electronic check,48.8,No
+5233-GEEAX,5,High risk,Month-to-month,8,No,No,Electronic check,29.4,Yes
+8993-PHFWD,5,High risk,Month-to-month,3,No,No,Electronic check,25.25,Yes
+3765-JXVKY,5,High risk,Month-to-month,1,No,No,Electronic check,74.7,Yes
+7330-WZLNC,5,High risk,Month-to-month,5,No,No,Electronic check,90.8,Yes
+9965-YOKZB,5,High risk,Month-to-month,9,No,No,Electronic check,83.85,Yes
+2962-XPMCQ,5,High risk,Month-to-month,2,No,No,Electronic check,45.15,Yes
+1678-FYZOW,5,High risk,Month-to-month,3,No,No,Electronic check,79.4,Yes
+4274-OWWYO,5,High risk,Month-to-month,1,No,No,Electronic check,74.35,Yes
+0637-KVDLV,5,High risk,Month-to-month,2,No,No,Electronic check,76.5,Yes
+5729-KLZAR,5,High risk,Month-to-month,4,No,No,Electronic check,80.85,Yes
+8740-CRYFY,5,High risk,Month-to-month,1,No,No,Electronic check,78.95,Yes
+3750-CKVKH,5,High risk,Month-to-month,2,No,No,Electronic check,67.75,Yes
+0018-NYROU,5,High risk,Month-to-month,5,No,No,Electronic check,68.95,No
+2952-QAYZF,5,High risk,Month-to-month,5,No,No,Electronic check,85.3,Yes
+4763-PGDPO,5,High risk,Month-to-month,4,No,No,Electronic check,70.4,Yes
+6326-MTTXK,5,High risk,Month-to-month,8,No,No,Electronic check,100.85,Yes
+5240-IJOQT,5,High risk,Month-to-month,1,No,No,Electronic check,74.7,Yes
+3223-DWFIO,5,High risk,Month-to-month,4,No,No,Electronic check,69.35,No
+2660-EMUBI,5,High risk,Month-to-month,10,No,No,Electronic check,95.35,Yes
+2984-AFWNC,5,High risk,Month-to-month,3,No,No,Electronic check,95.4,No
+7249-WBIYX,5,High risk,Month-to-month,10,No,No,Electronic check,85.6,Yes
+0330-IVZHA,5,High risk,Month-to-month,5,No,No,Electronic check,69.95,Yes
+9957-YODKZ,5,High risk,Month-to-month,6,No,No,Electronic check,80.8,No
+1157-BQCUW,5,High risk,Month-to-month,1,No,No,Electronic check,74.95,Yes
+6350-XFYGW,5,High risk,Month-to-month,4,No,No,Electronic check,94.75,No
+3428-XZMAZ,5,High risk,Month-to-month,1,No,No,Electronic check,69.35,Yes
+0318-QUUOB,5,High risk,Month-to-month,1,No,No,Electronic check,80.55,Yes
+5520-FVEWJ,5,High risk,Month-to-month,12,No,No,Electronic check,84.5,Yes
+1853-UDXBW,5,High risk,Month-to-month,1,No,No,Electronic check,70.0,Yes
+9415-TPKRV,5,High risk,Month-to-month,8,No,No,Electronic check,55.75,No
+1069-XAIEM,5,High risk,Month-to-month,1,No,No,Electronic check,85.05,Yes
+0325-XBFAC,5,High risk,Month-to-month,8,No,No,Electronic check,94.7,Yes
+2462-XIIJB,5,High risk,Month-to-month,5,No,No,Electronic check,92.5,Yes
+7817-BOQPW,5,High risk,Month-to-month,2,No,No,Electronic check,75.55,Yes
+6161-UUUTA,5,High risk,Month-to-month,3,No,No,Electronic check,79.9,Yes
+9717-QEBGU,5,High risk,Month-to-month,2,No,No,Electronic check,70.3,No
+0722-TROQR,5,High risk,Month-to-month,4,No,No,Electronic check,74.9,Yes
+4806-KEXQR,5,High risk,Month-to-month,4,No,No,Electronic check,79.9,Yes
+4729-XKASR,5,High risk,Month-to-month,1,No,No,Electronic check,24.75,Yes
+4749-OJKQU,5,High risk,Month-to-month,4,No,No,Electronic check,75.65,No
+9837-BMCLM,5,High risk,Month-to-month,3,No,No,Electronic check,78.5,Yes
+1455-UGQVH,5,High risk,Month-to-month,10,No,No,Electronic check,98.5,Yes
+4603-JANFB,5,High risk,Month-to-month,1,No,No,Electronic check,69.85,Yes
+0988-JRWWP,5,High risk,Month-to-month,3,No,No,Electronic check,54.2,No
+6711-FLDFB,5,High risk,Month-to-month,7,No,No,Electronic check,74.9,Yes
+7465-ZZRVX,5,High risk,Month-to-month,1,No,No,Electronic check,70.35,No
+0225-ZORZP,5,High risk,Month-to-month,3,No,No,Electronic check,84.3,No
+4702-IOQDC,5,High risk,Month-to-month,1,No,No,Electronic check,70.1,Yes
+2013-SGDXK,5,High risk,Month-to-month,1,No,No,Electronic check,84.3,Yes
+2012-NWRPA,5,High risk,Month-to-month,11,No,No,Electronic check,99.55,Yes
+8808-ELEHO,5,High risk,Month-to-month,8,No,No,Electronic check,81.25,Yes
+7675-OZCZG,5,High risk,Month-to-month,3,No,No,Electronic check,45.0,Yes
+7351-KYHQH,5,High risk,Month-to-month,7,No,No,Electronic check,64.95,No
+2761-OCIAX,5,High risk,Month-to-month,2,No,No,Electronic check,74.7,Yes
+7321-VGNKU,5,High risk,Month-to-month,2,No,No,Electronic check,70.35,No
+3068-OMWZA,5,High risk,Month-to-month,1,No,No,Electronic check,88.8,Yes
+1478-VPOAD,5,High risk,Month-to-month,1,No,No,Electronic check,43.8,No
+8580-AECUZ,5,High risk,Month-to-month,1,No,No,Electronic check,79.1,Yes
+2058-DCJBE,5,High risk,Month-to-month,5,No,No,Electronic check,69.75,Yes
+1219-NNDDO,5,High risk,Month-to-month,9,No,No,Electronic check,76.85,No
+2592-SEIFQ,5,High risk,Month-to-month,3,No,No,Electronic check,24.75,Yes
+9019-QVLZD,5,High risk,Month-to-month,1,No,No,Electronic check,79.55,Yes
+7394-LWLYN,5,High risk,Month-to-month,2,No,No,Electronic check,70.15,No
+1455-ESIQH,5,High risk,Month-to-month,1,No,No,Electronic check,89.1,Yes
+3754-DXMRT,5,High risk,Month-to-month,2,No,No,Electronic check,44.15,Yes
+7130-VTEWQ,5,High risk,Month-to-month,8,No,No,Electronic check,75.75,Yes
+6996-KNSML,5,High risk,Month-to-month,1,No,No,Electronic check,74.9,Yes
+0096-BXERS,5,High risk,Month-to-month,6,No,No,Electronic check,50.35,No
+1704-NRWYE,5,High risk,Month-to-month,9,No,No,Electronic check,80.85,Yes
+7858-GTZSP,5,High risk,Month-to-month,12,No,No,Electronic check,86.55,No
+0023-HGHWL,5,High risk,Month-to-month,1,No,No,Electronic check,25.1,Yes
+5215-LNLDJ,5,High risk,Month-to-month,7,No,No,Electronic check,24.7,No
+7398-SKNQZ,5,High risk,Month-to-month,3,No,No,Electronic check,94.9,No
+0375-HVGXO,5,High risk,Month-to-month,1,No,No,Electronic check,34.7,Yes
+8593-WHYHV,5,High risk,Month-to-month,3,No,No,Electronic check,85.3,Yes
+4854-CIDCF,5,High risk,Month-to-month,3,No,No,Electronic check,73.85,No
+3877-JRJIP,5,High risk,Month-to-month,1,No,No,Electronic check,59.85,Yes
+8375-DKEBR,5,High risk,Month-to-month,1,No,No,Electronic check,69.6,Yes
+7511-YMXVQ,5,High risk,Month-to-month,9,No,No,Electronic check,45.4,Yes
+9804-ICWBG,5,High risk,Month-to-month,1,No,No,Electronic check,69.9,Yes
+9391-EOYLI,5,High risk,Month-to-month,12,No,No,Electronic check,80.45,Yes
+6519-CFDBX,5,High risk,Month-to-month,2,No,No,Electronic check,45.4,No
+7198-GLXTC,5,High risk,Month-to-month,2,No,No,Electronic check,79.0,Yes
+8380-PEFPE,5,High risk,Month-to-month,1,No,No,Electronic check,71.65,Yes
+5797-APWZC,5,High risk,Month-to-month,1,No,No,Electronic check,90.6,Yes
+4228-ZGYUW,5,High risk,Month-to-month,4,No,No,Electronic check,90.05,Yes
+0187-QSXOE,5,High risk,Month-to-month,7,No,No,Electronic check,89.0,No
+4229-CZMLL,5,High risk,Month-to-month,6,No,No,Electronic check,74.9,Yes
+6715-OFDBP,5,High risk,Month-to-month,5,No,No,Electronic check,70.05,Yes
+1567-DSCIC,5,High risk,Month-to-month,8,No,No,Electronic check,94.0,Yes
+5482-PLVPE,5,High risk,Month-to-month,2,No,No,Electronic check,24.35,Yes
+4395-PZMSN,5,High risk,Month-to-month,5,No,No,Electronic check,85.55,No
+5442-UTCVD,5,High risk,Month-to-month,3,No,No,Electronic check,91.85,Yes
+3519-ZKXGG,5,High risk,Month-to-month,3,No,No,Electronic check,75.85,Yes
+6416-TVAIH,5,High risk,Month-to-month,1,No,No,Electronic check,68.5,Yes
+3045-XETSH,5,High risk,Month-to-month,10,No,No,Electronic check,94.85,Yes
+7044-YAACC,5,High risk,Month-to-month,4,No,No,Electronic check,70.2,No
+2777-PHDEI,5,High risk,Month-to-month,1,No,No,Electronic check,78.05,Yes
+1196-AMORA,5,High risk,Month-to-month,7,No,No,Electronic check,73.6,Yes
+3329-WDIOK,5,High risk,Month-to-month,3,No,No,Electronic check,50.6,Yes
+1915-IOFGU,5,High risk,Month-to-month,1,No,No,Electronic check,70.5,Yes
+2688-BHGOG,5,High risk,Month-to-month,9,No,No,Electronic check,79.55,No
+7665-TOALD,5,High risk,Month-to-month,1,No,No,Electronic check,69.6,Yes
+4282-YMKNA,5,High risk,Month-to-month,9,No,No,Electronic check,74.75,Yes
+1919-RTPQD,5,High risk,Month-to-month,7,No,No,Electronic check,44.75,No
+0746-JTRFU,5,High risk,Month-to-month,2,No,No,Electronic check,25.05,Yes
+4587-VVTOX,5,High risk,Month-to-month,6,No,No,Electronic check,105.3,Yes
+7404-JLKQG,5,High risk,Month-to-month,3,No,No,Electronic check,57.55,No
+5597-GLBUC,5,High risk,Month-to-month,1,No,No,Electronic check,85.45,Yes
+8356-WUAOJ,5,High risk,Month-to-month,1,No,No,Electronic check,45.0,No
+6910-HADCM,5,High risk,Month-to-month,1,No,No,Electronic check,76.35,Yes
+0923-PNFUB,5,High risk,Month-to-month,3,No,No,Electronic check,83.75,Yes
+3030-YDNRM,5,High risk,Month-to-month,8,No,No,Electronic check,74.85,No
+8080-DDEMJ,5,High risk,Month-to-month,1,No,No,Electronic check,45.1,Yes
+0621-TWIEM,5,High risk,Month-to-month,10,No,No,Electronic check,45.55,Yes
+2485-ITVKB,5,High risk,Month-to-month,2,No,No,Electronic check,35.1,Yes
+1612-EOHDH,5,High risk,Month-to-month,1,No,No,Electronic check,45.15,Yes
+6702-OHFWR,5,High risk,Month-to-month,1,No,No,Electronic check,43.3,Yes
+0107-YHINA,5,High risk,Month-to-month,1,No,No,Electronic check,99.75,Yes
+3494-JCHRQ,5,High risk,Month-to-month,1,No,No,Electronic check,70.05,Yes
+6474-FVJLC,5,High risk,Month-to-month,2,No,No,Electronic check,86.0,Yes
+1200-TUZHR,5,High risk,Month-to-month,8,No,No,Electronic check,85.2,No
+1334-FJSVR,5,High risk,Month-to-month,1,No,No,Electronic check,24.25,Yes
+6959-UWKHF,5,High risk,Month-to-month,1,No,No,Electronic check,42.9,Yes
+8720-RQSBJ,5,High risk,Month-to-month,1,No,No,Electronic check,44.0,No
+4505-EXZHB,5,High risk,Month-to-month,6,No,No,Electronic check,74.4,Yes
+6689-KXGBO,5,High risk,Month-to-month,1,No,No,Electronic check,50.55,Yes
+8972-HJWNV,5,High risk,Month-to-month,7,No,No,Electronic check,84.55,Yes
+5261-QSHQM,5,High risk,Month-to-month,4,No,No,Electronic check,24.45,Yes
+8161-QYMTT,5,High risk,Month-to-month,7,No,No,Electronic check,94.1,No
+5404-GGUKR,5,High risk,Month-to-month,5,No,No,Electronic check,51.35,No
+7625-XCQRH,5,High risk,Month-to-month,11,No,No,Electronic check,76.5,Yes
+5276-KQWHG,5,High risk,Month-to-month,2,No,No,Electronic check,69.6,Yes
+1767-TGTKO,5,High risk,Month-to-month,8,No,No,Electronic check,45.45,No
+7359-PTSXY,5,High risk,Month-to-month,1,No,No,Electronic check,45.75,Yes
+2656-TABEH,5,High risk,Month-to-month,4,No,No,Electronic check,100.2,Yes
+0004-TLHLJ,5,High risk,Month-to-month,4,No,No,Electronic check,73.9,Yes
+6372-RFVNS,5,High risk,Month-to-month,1,No,No,Electronic check,78.8,Yes
+4570-QHXHL,5,High risk,Month-to-month,9,No,No,Electronic check,43.75,No
+1304-NECVQ,5,High risk,Month-to-month,2,No,No,Electronic check,78.55,Yes
+8945-GRKHX,5,High risk,Month-to-month,1,No,No,Electronic check,78.65,Yes
+4090-KPJIP,5,High risk,Month-to-month,3,No,No,Electronic check,74.95,No
+4503-BDXBD,5,High risk,Month-to-month,11,No,No,Electronic check,74.95,Yes
+2959-MJHIC,5,High risk,Month-to-month,4,No,No,Electronic check,80.35,Yes
+3871-IKPYH,5,High risk,Month-to-month,1,No,No,Electronic check,69.1,Yes
+5834-ASPWA,5,High risk,Month-to-month,1,No,No,Electronic check,75.45,Yes
+6689-TCZHQ,5,High risk,Month-to-month,5,No,No,Electronic check,78.95,Yes
+3318-NMQXL,5,High risk,Month-to-month,3,No,No,Electronic check,92.0,No
+6637-KYRCV,5,High risk,Month-to-month,5,No,No,Electronic check,30.5,No
+1960-UYCNN,5,High risk,Month-to-month,10,No,No,Electronic check,95.25,No
+8183-ONMXC,5,High risk,Month-to-month,2,No,No,Electronic check,80.75,Yes
+5054-IEXZT,5,High risk,Month-to-month,1,No,No,Electronic check,75.35,Yes
+0224-HJAPT,5,High risk,Month-to-month,5,No,No,Electronic check,47.15,Yes
+5445-UTODQ,5,High risk,Month-to-month,7,No,No,Electronic check,81.1,Yes
+1024-VRZHF,5,High risk,Month-to-month,11,No,No,Electronic check,74.95,Yes
+9497-QCMMS,5,High risk,Month-to-month,1,No,No,Electronic check,93.55,Yes
+9828-AOQLM,5,High risk,Month-to-month,1,No,No,Electronic check,45.7,Yes
+8000-REIQB,5,High risk,Month-to-month,1,No,No,Electronic check,69.95,Yes
+7615-ESMYF,5,High risk,Month-to-month,2,No,No,Electronic check,44.6,Yes
+8800-JOOCF,5,High risk,Month-to-month,12,No,No,Electronic check,84.05,No
+4806-HIPDW,5,High risk,Month-to-month,1,No,No,Electronic check,68.95,Yes
+4424-TKOPW,5,High risk,Month-to-month,2,No,No,Electronic check,93.85,Yes
+8443-ZRDBZ,5,High risk,Month-to-month,4,No,No,Electronic check,76.05,Yes
+9773-PEQBZ,5,High risk,Month-to-month,10,No,No,Electronic check,79.85,No
+5960-WPXQM,5,High risk,Month-to-month,1,No,No,Electronic check,79.05,Yes
+8337-UPOAQ,5,High risk,Month-to-month,10,No,No,Electronic check,89.8,Yes
+3453-RTHJQ,5,High risk,Month-to-month,6,No,No,Electronic check,69.1,No
+1508-DFXCU,5,High risk,Month-to-month,12,No,No,Electronic check,81.45,No
+6410-LEFEN,5,High risk,Month-to-month,9,No,No,Electronic check,45.15,Yes
+8644-XLFBW,5,High risk,Month-to-month,1,No,No,Electronic check,71.65,Yes
+2903-YYTBW,5,High risk,Month-to-month,1,No,No,Electronic check,44.55,No
+9306-CPCBC,5,High risk,Month-to-month,3,No,No,Electronic check,74.25,Yes
+1833-VGRUM,5,High risk,Month-to-month,1,No,No,Electronic check,74.2,Yes
+8086-OVPWV,5,High risk,Month-to-month,2,No,No,Electronic check,80.2,Yes
+8861-HGGKB,5,High risk,Month-to-month,10,No,No,Electronic check,86.45,Yes
+4795-KTRTH,5,High risk,Month-to-month,5,No,No,Electronic check,81.0,Yes
+3177-LASXD,5,High risk,Month-to-month,1,No,No,Electronic check,71.35,Yes
+8775-ERLNB,5,High risk,Month-to-month,1,No,No,Electronic check,74.3,No
+0925-VYDLG,5,High risk,Month-to-month,3,No,No,Electronic check,75.25,Yes
+9734-UYXQI,5,High risk,Month-to-month,2,No,No,Electronic check,49.4,Yes
+4958-GZWIY,5,High risk,Month-to-month,7,No,No,Electronic check,48.7,Yes
+2018-QKYGT,5,High risk,Month-to-month,1,No,No,Electronic check,81.05,No
+9300-RENDD,5,High risk,Month-to-month,1,No,No,Electronic check,79.95,Yes
+8087-LGYHQ,5,High risk,Month-to-month,9,No,No,Electronic check,94.05,No
+7206-PQBBZ,5,High risk,Month-to-month,11,No,No,Electronic check,70.2,No
+9488-HGMJH,5,High risk,Month-to-month,1,No,No,Electronic check,71.15,Yes
+3878-AVSOQ,5,High risk,Month-to-month,1,No,No,Electronic check,71.25,No
+1016-DJTSV,5,High risk,Month-to-month,8,No,No,Electronic check,69.7,No
+0612-RTZZA,5,High risk,Month-to-month,1,No,No,Electronic check,25.25,Yes
+6688-UZPWD,5,High risk,Month-to-month,11,No,No,Electronic check,102.0,Yes
+8816-VXNZD,5,High risk,Month-to-month,1,No,No,Electronic check,75.1,Yes
+7825-GKXMW,5,High risk,Month-to-month,1,No,No,Electronic check,45.8,Yes
+3716-BDVDB,5,High risk,Month-to-month,1,No,No,Electronic check,69.1,Yes
+2645-QTLMB,5,High risk,Month-to-month,7,No,No,Electronic check,94.25,Yes
+5288-AHOUP,5,High risk,Month-to-month,11,No,No,Electronic check,78.5,No
+1624-NALOJ,5,High risk,Month-to-month,5,No,No,Electronic check,89.8,Yes
+9057-SIHCH,5,High risk,Month-to-month,3,No,No,Electronic check,96.6,Yes
+2897-DOVND,5,High risk,Month-to-month,2,No,No,Electronic check,69.8,No
+3489-HHPFY,5,High risk,Month-to-month,2,No,No,Electronic check,84.05,No
+0508-OOLTO,5,High risk,Month-to-month,2,No,No,Electronic check,71.65,No
+2737-YNGYW,5,High risk,Month-to-month,2,No,No,Electronic check,80.55,Yes
+4349-GFQHK,5,High risk,Month-to-month,1,No,No,Electronic check,54.35,Yes
+7802-EFKNY,5,High risk,Month-to-month,5,No,No,Electronic check,24.95,Yes
+2038-OEQZH,5,High risk,Month-to-month,4,No,No,Electronic check,86.05,No
+4695-WJZUE,5,High risk,Month-to-month,2,No,No,Electronic check,88.55,Yes
+8160-HOWOX,5,High risk,Month-to-month,7,No,No,Electronic check,66.85,No
+1391-UBDAR,5,High risk,Month-to-month,11,No,No,Electronic check,72.9,No
+0248-IPDFW,5,High risk,Month-to-month,1,No,No,Electronic check,50.1,No
+5159-YFPKQ,5,High risk,Month-to-month,2,No,No,Electronic check,75.8,Yes
+3995-WFCSM,5,High risk,Month-to-month,2,No,No,Electronic check,60.85,No
+3988-RQIXO,5,High risk,Month-to-month,1,No,No,Electronic check,91.3,Yes
+2514-GINMM,5,High risk,Month-to-month,1,No,No,Electronic check,79.5,Yes
+4285-GYRQC,5,High risk,Month-to-month,7,No,No,Electronic check,86.25,Yes
+7216-EWTRS,5,High risk,Month-to-month,1,No,No,Electronic check,100.8,Yes
+6128-CZOMY,5,High risk,Month-to-month,1,No,No,Electronic check,45.65,Yes
+7594-RQHXR,5,High risk,Month-to-month,1,No,No,Electronic check,79.6,Yes
+1077-HUUJM,5,High risk,Month-to-month,7,No,No,Electronic check,71.05,No
+4317-VTEOA,5,High risk,Month-to-month,1,No,No,Electronic check,50.75,Yes
+6357-JJPQT,5,High risk,Month-to-month,3,No,No,Electronic check,80.5,No
+9026-LHEVG,5,High risk,Month-to-month,9,No,No,Electronic check,40.75,No
+6185-TASNN,5,High risk,Month-to-month,1,No,No,Electronic check,46.3,No
+7743-EXURX,5,High risk,Month-to-month,8,No,No,Electronic check,51.05,Yes
+7274-RTAPZ,5,High risk,Month-to-month,1,No,No,Electronic check,90.55,Yes
+2831-EBWRN,5,High risk,Month-to-month,4,No,No,Electronic check,45.9,No
+8414-MYSHR,5,High risk,Month-to-month,5,No,No,Electronic check,91.4,Yes
+3199-XGZCY,5,High risk,Month-to-month,8,No,No,Electronic check,75.25,No
+7587-RZNME,5,High risk,Month-to-month,3,No,No,Electronic check,43.3,Yes
+7339-POGZN,5,High risk,Month-to-month,4,No,No,Electronic check,50.7,No
+4988-IQIGL,5,High risk,Month-to-month,1,No,No,Electronic check,75.35,Yes
+9799-CAYJJ,5,High risk,Month-to-month,2,No,No,Electronic check,69.3,No
+1335-NTIUC,5,High risk,Month-to-month,9,No,No,Electronic check,24.95,No
+2545-EBUPK,5,High risk,Month-to-month,2,No,No,Electronic check,84.05,No
+9026-RNUJS,5,High risk,Month-to-month,5,No,No,Electronic check,50.35,Yes
+2880-FPNAE,5,High risk,Month-to-month,2,No,No,Electronic check,74.2,No
+3496-LFSZU,5,High risk,Month-to-month,4,No,No,Electronic check,70.5,No
+2482-CZGBB,5,High risk,Month-to-month,10,No,No,Electronic check,70.0,Yes
+7245-NIIWQ,5,High risk,Month-to-month,3,No,No,Electronic check,69.85,No
+4529-CKBCL,5,High risk,Month-to-month,2,No,No,Electronic check,80.2,Yes
+4140-MUHUG,5,High risk,Month-to-month,3,No,No,Electronic check,86.85,Yes
+8064-RAVOH,5,High risk,Month-to-month,1,No,No,Electronic check,49.85,No
+7180-PISOG,5,High risk,Month-to-month,1,No,No,Electronic check,74.5,Yes
+4373-VVHQL,5,High risk,Month-to-month,1,No,No,Electronic check,44.75,No
+7488-MXJIV,5,High risk,Month-to-month,4,No,No,Electronic check,85.65,Yes
+2027-FECZV,5,High risk,Month-to-month,12,No,No,Electronic check,106.7,Yes
+2672-DZUOY,5,High risk,Month-to-month,1,No,No,Electronic check,25.15,Yes
+4706-DGAHW,5,High risk,Month-to-month,1,No,No,Electronic check,45.2,No
+9787-XVQIU,5,High risk,Month-to-month,1,No,No,Electronic check,75.3,Yes
+8051-HJRLT,5,High risk,Month-to-month,1,No,No,Electronic check,70.55,Yes
+7928-VJYAB,5,High risk,Month-to-month,11,No,No,Electronic check,90.6,No
+8739-XNIKG,5,High risk,Month-to-month,5,No,No,Electronic check,84.0,No
+2789-HQBOU,5,High risk,Month-to-month,3,No,No,Electronic check,80.35,No
+0840-DFEZH,5,High risk,Month-to-month,7,No,No,Electronic check,75.35,No
+4951-UKAAQ,5,High risk,Month-to-month,4,No,No,Electronic check,88.95,Yes
+0897-FEGMU,5,High risk,Month-to-month,11,No,No,Electronic check,99.5,Yes
+3891-PUQOD,5,High risk,Month-to-month,1,No,No,Electronic check,59.2,Yes
+5178-LMXOP,5,High risk,Month-to-month,1,No,No,Electronic check,95.1,Yes
+8185-UPYBR,5,High risk,Month-to-month,6,No,No,Electronic check,75.5,Yes
+4585-HETAI,5,High risk,Month-to-month,4,No,No,Electronic check,73.75,Yes
+7526-BEZQB,5,High risk,Month-to-month,12,No,No,Electronic check,96.05,Yes
+7365-BVCJH,5,High risk,Month-to-month,1,No,No,Electronic check,24.4,No
+4112-LUEIZ,5,High risk,Month-to-month,10,No,No,Electronic check,89.5,Yes
+4510-HIMLV,5,High risk,Month-to-month,1,No,No,Electronic check,69.8,Yes
+4210-QFJMF,5,High risk,Month-to-month,4,No,No,Electronic check,79.15,Yes
+0928-JMXNP,5,High risk,Month-to-month,4,No,No,Electronic check,29.9,No
+7779-LGOVN,5,High risk,Month-to-month,10,No,No,Electronic check,86.65,Yes
+3902-FOIGH,5,High risk,Month-to-month,12,No,No,Electronic check,101.35,Yes
+0697-ZMSWS,5,High risk,Month-to-month,4,No,No,Electronic check,85.65,Yes
+1640-PLFMP,5,High risk,Month-to-month,1,No,No,Electronic check,70.25,No
+2041-JIJCI,5,High risk,Month-to-month,5,No,No,Electronic check,64.0,No
+2636-ALXXZ,5,High risk,Month-to-month,1,No,No,Electronic check,69.6,Yes
+9885-CSMWE,5,High risk,Month-to-month,1,No,No,Electronic check,78.45,Yes
+8058-JMEQO,5,High risk,Month-to-month,9,No,No,Electronic check,84.45,Yes
+5043-TRZWM,5,High risk,Month-to-month,1,No,No,Electronic check,75.55,No
+2929-ERCFZ,5,High risk,Month-to-month,8,No,No,Electronic check,94.2,Yes
+7548-SEPYI,5,High risk,Month-to-month,5,No,No,Electronic check,96.25,Yes
+1846-XWOQN,5,High risk,Month-to-month,1,No,No,Electronic check,70.15,Yes
+9822-OAOVB,5,High risk,Month-to-month,1,No,No,Electronic check,55.45,No
+7318-EIVKO,5,High risk,Month-to-month,8,No,No,Electronic check,59.25,No
+3722-WPXTK,5,High risk,Month-to-month,1,No,No,Electronic check,88.35,Yes
+8835-VSDSE,5,High risk,Month-to-month,2,No,No,Electronic check,70.7,Yes
+9603-OAIHC,5,High risk,Month-to-month,1,No,No,Electronic check,70.05,No
+7854-FOKSF,5,High risk,Month-to-month,1,No,No,Electronic check,35.9,Yes
+1399-UBQIU,5,High risk,Month-to-month,11,No,No,Electronic check,69.35,No
+2205-YMZZJ,5,High risk,Month-to-month,7,No,No,Electronic check,84.8,Yes
+1475-VWVDO,5,High risk,Month-to-month,7,No,No,Electronic check,74.9,No
+1197-BVMVG,5,High risk,Month-to-month,4,No,No,Electronic check,74.45,No
+6860-YRJZP,5,High risk,Month-to-month,9,No,No,Electronic check,74.05,No
+5077-DXTCG,5,High risk,Month-to-month,1,No,No,Electronic check,45.3,Yes
+8149-RSOUN,5,High risk,Month-to-month,1,No,No,Electronic check,93.85,Yes
+0581-BXBUB,5,High risk,Month-to-month,4,No,No,Electronic check,72.75,No
+5150-ITWWB,5,High risk,Month-to-month,3,No,No,Electronic check,94.85,No
+5519-NPHVG,5,High risk,Month-to-month,12,No,No,Electronic check,94.2,Yes
+0570-BFQHT,5,High risk,Month-to-month,9,No,No,Electronic check,80.55,No
+5501-TVMGM,5,High risk,Month-to-month,1,No,No,Electronic check,55.25,No
+4484-CGXFK,5,High risk,Month-to-month,3,No,No,Electronic check,55.3,Yes
+8931-GJJIQ,5,High risk,Month-to-month,9,No,No,Electronic check,83.3,Yes
+2609-IAICY,5,High risk,Month-to-month,1,No,No,Electronic check,77.15,Yes
+2636-OHFMN,5,High risk,Month-to-month,4,No,No,Electronic check,48.55,Yes
+9588-OZDMQ,5,High risk,Month-to-month,2,No,No,Electronic check,45.0,No
+4910-GMJOT,5,High risk,Month-to-month,1,No,No,Electronic check,94.6,Yes
+7145-FEJWU,5,High risk,Month-to-month,12,No,No,Electronic check,105.3,No
+4927-WWOOZ,5,High risk,Month-to-month,2,No,No,Electronic check,91.45,No
+5976-JCJRH,5,High risk,Month-to-month,10,No,No,Electronic check,70.3,Yes
+6734-GMPVK,5,High risk,Month-to-month,5,No,No,Electronic check,105.3,No
+7576-OYWBN,5,High risk,Month-to-month,3,No,No,Electronic check,76.05,Yes
+8325-QRPZR,5,High risk,Month-to-month,7,No,No,Electronic check,75.15,No
+2262-SLNVK,5,High risk,Month-to-month,1,No,No,Electronic check,70.1,No
+5539-TMZLF,5,High risk,Month-to-month,1,No,No,Electronic check,69.75,Yes
+1728-BQDMA,5,High risk,Month-to-month,2,No,No,Electronic check,44.45,No
+4770-UEZOX,5,High risk,Month-to-month,2,No,No,Electronic check,74.75,No
+7613-LLQFO,5,High risk,Month-to-month,12,No,No,Electronic check,84.45,Yes
+5277-ZLOOR,5,High risk,Month-to-month,2,No,No,Electronic check,85.55,Yes
+1761-AEZZR,5,High risk,Month-to-month,1,No,No,Electronic check,79.55,Yes
+7120-RFMVS,5,High risk,Month-to-month,1,No,No,Electronic check,84.5,Yes
+1406-PUQVY,5,High risk,Month-to-month,1,No,No,Electronic check,49.9,No
+3677-IYRBF,5,High risk,Month-to-month,2,No,No,Electronic check,30.4,Yes
+0315-LVCRK,5,High risk,Month-to-month,11,No,No,Electronic check,84.8,No
+7005-CCBKV,5,High risk,Month-to-month,6,No,No,Electronic check,84.4,Yes
+6652-YFFJO,5,High risk,Month-to-month,11,No,No,Electronic check,64.9,No
+6376-GAHQE,5,High risk,Month-to-month,4,No,No,Electronic check,77.85,Yes
+6979-ZNSFF,5,High risk,Month-to-month,8,No,No,Electronic check,87.05,Yes
+0564-JJHGS,5,High risk,Month-to-month,9,No,No,Electronic check,95.5,Yes
+2672-HUYVI,5,High risk,Month-to-month,6,No,No,Electronic check,91.1,Yes
+4626-GYCZP,5,High risk,Month-to-month,7,No,No,Electronic check,93.85,Yes
+7409-KIUTL,5,High risk,Month-to-month,1,No,No,Electronic check,71.0,Yes
+0495-RVCBF,5,High risk,Month-to-month,1,No,No,Electronic check,79.7,Yes
+0679-IDSTG,5,High risk,Month-to-month,1,No,No,Electronic check,69.25,Yes
+1428-GTBJJ,5,High risk,Month-to-month,11,No,No,Electronic check,74.55,Yes
+5542-TBBWB,5,High risk,Month-to-month,1,No,No,Electronic check,69.9,No
+0258-NOKBL,5,High risk,Month-to-month,3,No,No,Electronic check,90.4,No
+6861-XWTWQ,5,High risk,Month-to-month,7,No,No,Electronic check,99.25,Yes
+2725-KXXWT,5,High risk,Month-to-month,1,No,No,Electronic check,90.75,Yes
+8348-HFYIV,5,High risk,Month-to-month,2,No,No,Electronic check,49.25,Yes
+7341-LXCAF,5,High risk,Month-to-month,4,No,No,Electronic check,74.65,Yes
+1569-TTNYJ,5,High risk,Month-to-month,5,No,No,Electronic check,78.75,Yes
+1942-OQFRW,5,High risk,Month-to-month,1,No,No,Electronic check,44.0,No
+7598-UAASY,5,High risk,Month-to-month,2,No,No,Electronic check,76.4,Yes
+8622-ZLFKO,5,High risk,Month-to-month,6,No,No,Electronic check,90.75,No
+8225-BTJAU,5,High risk,Month-to-month,10,No,No,Electronic check,79.25,Yes
+4236-UJPWO,5,High risk,Month-to-month,2,No,No,Electronic check,24.5,No
+1143-NMNQJ,5,High risk,Month-to-month,2,No,No,Electronic check,85.7,Yes
+7209-JCUDS,5,High risk,Month-to-month,10,No,No,Electronic check,94.9,Yes
+1724-BQUHA,5,High risk,Month-to-month,5,No,No,Electronic check,89.5,Yes
+4826-XTSOH,5,High risk,Month-to-month,1,No,No,Electronic check,86.05,Yes
+2495-INZWQ,5,High risk,Month-to-month,4,No,No,Electronic check,44.55,Yes
+2408-WITXK,5,High risk,Month-to-month,10,No,No,Electronic check,34.7,Yes
+9743-DQKQW,5,High risk,Month-to-month,3,No,No,Electronic check,25.1,No
+2691-NZETQ,5,High risk,Month-to-month,9,No,No,Electronic check,85.35,Yes
+0709-TVGUR,5,High risk,Month-to-month,9,No,No,Electronic check,74.55,Yes
+6023-YEBUP,5,High risk,Month-to-month,3,No,No,Electronic check,100.95,Yes
+7517-LDMPS,5,High risk,Month-to-month,12,No,No,Electronic check,84.6,No
+4102-OQUPX,5,High risk,Month-to-month,1,No,No,Electronic check,74.4,Yes
+3999-QGRJH,5,High risk,Month-to-month,8,No,No,Electronic check,69.7,Yes
+2454-RPBRZ,5,High risk,Month-to-month,12,No,No,Electronic check,98.1,Yes
+2740-TVLFN,5,High risk,Month-to-month,1,No,No,Electronic check,50.15,No
+2004-OCQXK,5,High risk,Month-to-month,1,No,No,Electronic check,81.95,Yes
+5027-QPKTE,5,High risk,Month-to-month,7,No,No,Electronic check,69.35,Yes
+5480-HPRRX,5,High risk,Month-to-month,3,No,No,Electronic check,25.3,Yes
+0295-PPHDO,5,High risk,Month-to-month,1,No,No,Electronic check,95.45,Yes
+9274-CNFMO,5,High risk,Month-to-month,4,No,No,Electronic check,74.95,Yes
+8992-JQYUN,5,High risk,Month-to-month,1,No,No,Electronic check,50.35,Yes
+2446-PLQVO,5,High risk,Month-to-month,1,No,No,Electronic check,70.3,Yes
+9451-LPGOO,5,High risk,Month-to-month,7,No,No,Electronic check,86.8,Yes
+3191-CSNMG,5,High risk,Month-to-month,3,No,No,Electronic check,80.7,No
+1273-MTETI,5,High risk,Month-to-month,4,No,No,Electronic check,88.85,Yes
+8779-QRDMV,5,High risk,Month-to-month,1,No,No,Electronic check,39.65,Yes
+2990-HWIML,5,High risk,Month-to-month,6,No,No,Electronic check,89.5,Yes
+7384-GHBPI,5,High risk,Month-to-month,3,No,No,Electronic check,35.15,Yes
+7234-FECYN,5,High risk,Month-to-month,8,No,No,Electronic check,101.35,Yes
+1400-MMYXY,5,High risk,Month-to-month,3,No,No,Electronic check,105.9,Yes
+1750-CSKKM,5,High risk,Month-to-month,9,No,No,Electronic check,55.35,Yes
+2215-ZAFGX,5,High risk,Month-to-month,9,No,No,Electronic check,85.5,No
+6457-GIRWB,5,High risk,Month-to-month,1,No,No,Electronic check,69.35,Yes
+6502-MJQAE,5,High risk,Month-to-month,1,No,No,Electronic check,69.6,Yes
+7693-LCKZL,5,High risk,Month-to-month,5,No,No,Electronic check,80.15,Yes
+0723-DRCLG,5,High risk,Month-to-month,1,No,No,Electronic check,74.45,Yes
+8083-YTZES,5,High risk,Month-to-month,4,No,No,Electronic check,74.35,Yes
+8665-UTDHZ,5,High risk,Month-to-month,1,No,No,Electronic check,30.2,Yes
+7590-VHVEG,5,High risk,Month-to-month,1,No,No,Electronic check,29.85,No
+9237-HQITU,5,High risk,Month-to-month,2,No,No,Electronic check,70.7,Yes
+1471-GIQKQ,5,High risk,Month-to-month,1,No,No,Electronic check,49.95,No
+2235-DWLJU,5,High risk,Month-to-month,6,No,No,Electronic check,44.4,No
+6894-LFHLY,5,High risk,Month-to-month,1,No,No,Electronic check,75.75,Yes
+0390-DCFDQ,4,High risk,Month-to-month,1,No,No,Mailed check,70.45,Yes
+1122-JWTJW,4,High risk,Month-to-month,1,No,No,Mailed check,70.65,Yes
+1035-IPQPU,4,High risk,Month-to-month,63,No,No,Electronic check,103.5,No
+8775-CEBBJ,4,High risk,Month-to-month,9,No,No,Bank transfer (automatic),44.2,Yes
+4801-JZAZL,4,High risk,Month-to-month,11,Yes,No,Electronic check,29.6,No
+6583-QGCSI,4,High risk,Month-to-month,50,No,No,Electronic check,88.05,Yes
+2523-EWWZL,4,High risk,Month-to-month,27,No,No,Electronic check,76.1,No
+0928-XUTSN,4,High risk,Month-to-month,13,No,No,Electronic check,80.5,No
+6304-IJFSQ,4,High risk,Month-to-month,3,No,No,Mailed check,49.9,Yes
+2504-DSHIH,4,High risk,Month-to-month,23,No,No,Electronic check,86.8,No
+6496-JDSSB,4,High risk,Month-to-month,8,No,No,Bank transfer (automatic),80.0,No
+2232-DMLXU,4,High risk,Month-to-month,1,No,No,Mailed check,55.2,Yes
+1251-KRREG,4,High risk,Month-to-month,2,No,No,Mailed check,54.4,Yes
+9903-LYSAB,4,High risk,Month-to-month,18,No,No,Electronic check,73.15,No
+6582-OIVSP,4,High risk,Month-to-month,1,No,No,Mailed check,45.3,No
+9367-WXLCH,4,High risk,Month-to-month,8,No,No,Bank transfer (automatic),84.5,Yes
+1918-ZBFQJ,4,High risk,Month-to-month,13,No,No,Electronic check,79.25,Yes
+1442-BQPVU,4,High risk,Month-to-month,13,No,No,Electronic check,29.15,No
+1564-NTYXF,4,High risk,Month-to-month,13,No,No,Electronic check,82.0,Yes
+4183-MYFRB,4,High risk,Month-to-month,21,No,No,Electronic check,90.05,No
+4522-AKYLR,4,High risk,Month-to-month,13,No,No,Electronic check,54.8,No
+0221-WMXNQ,4,High risk,Month-to-month,4,Yes,No,Electronic check,75.35,No
+9947-OTFQU,4,High risk,Month-to-month,15,No,No,Electronic check,74.4,Yes
+4959-JOSRX,4,High risk,Month-to-month,2,No,No,Credit card (automatic),44.6,Yes
+3606-TWKGI,4,High risk,Month-to-month,13,No,No,Electronic check,106.9,Yes
+8676-TRMJS,4,High risk,Month-to-month,3,No,No,Mailed check,75.0,Yes
+0749-IRGQE,4,High risk,Month-to-month,13,No,No,Electronic check,45.3,No
+9003-CPATH,4,High risk,Month-to-month,42,No,No,Electronic check,79.9,No
+2272-QAGFO,4,High risk,Month-to-month,14,No,No,Electronic check,74.3,Yes
+3545-CNWRG,4,High risk,Month-to-month,49,No,No,Electronic check,98.35,No
+1785-BPHTP,4,High risk,Month-to-month,28,No,No,Electronic check,85.45,No
+4989-LIXVT,4,High risk,Month-to-month,68,No,No,Electronic check,95.9,No
+9850-OWRHQ,4,High risk,Month-to-month,3,No,No,Credit card (automatic),74.1,Yes
+4130-MZLCC,4,High risk,Month-to-month,5,No,No,Bank transfer (automatic),50.55,No
+9317-WZPGV,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),79.75,Yes
+5295-PCJOO,4,High risk,Month-to-month,4,Yes,No,Electronic check,49.4,Yes
+3855-ONCAR,4,High risk,Month-to-month,4,No,No,Mailed check,78.9,No
+3990-QYKBE,4,High risk,Month-to-month,37,No,No,Electronic check,92.5,Yes
+9572-WUKSB,4,High risk,Month-to-month,3,No,Yes,Electronic check,29.9,No
+5204-QZXPU,4,High risk,Month-to-month,19,No,No,Electronic check,39.65,Yes
+3768-NLUBH,4,High risk,Month-to-month,57,No,No,Electronic check,100.6,Yes
+4727-MCYZG,4,High risk,Month-to-month,1,No,No,Mailed check,55.55,No
+9565-DJPIB,4,High risk,Month-to-month,4,No,No,Mailed check,89.6,Yes
+2608-BHKFN,4,High risk,Month-to-month,4,No,No,Credit card (automatic),70.05,Yes
+9462-MJUAW,4,High risk,Month-to-month,4,No,No,Mailed check,50.4,Yes
+4283-FUTGF,4,High risk,Month-to-month,19,No,No,Electronic check,79.85,Yes
+0137-OCGAB,4,High risk,Month-to-month,1,No,No,Mailed check,80.2,Yes
+7593-JNWRU,4,High risk,Month-to-month,6,No,No,Bank transfer (automatic),44.6,Yes
+5028-GZLDO,4,High risk,Month-to-month,2,No,No,Credit card (automatic),70.7,Yes
+3518-PZXZQ,4,High risk,Month-to-month,1,No,No,Mailed check,55.3,No
+0924-BJCRC,4,High risk,Month-to-month,60,No,No,Electronic check,89.45,No
+0415-MOSGF,4,High risk,Month-to-month,1,No,No,Mailed check,44.4,Yes
+2397-BRLOM,4,High risk,Month-to-month,8,No,No,Credit card (automatic),80.45,Yes
+2346-DJQTB,4,High risk,Month-to-month,35,No,No,Electronic check,24.15,No
+4749-VFKVB,4,High risk,Month-to-month,1,No,No,Mailed check,50.1,Yes
+7938-OUHIO,4,High risk,Month-to-month,3,No,Yes,Electronic check,98.7,Yes
+6128-AQBMT,4,High risk,Month-to-month,41,No,No,Electronic check,53.95,No
+9163-GHAYE,4,High risk,Month-to-month,15,No,No,Electronic check,48.85,No
+3904-UKFRE,4,High risk,Month-to-month,4,Yes,No,Electronic check,80.1,No
+6645-MXQJT,4,High risk,Month-to-month,2,Yes,No,Electronic check,97.1,No
+6857-VWJDT,4,High risk,Month-to-month,1,No,No,Mailed check,95.65,Yes
+9506-UXUSK,4,High risk,Month-to-month,13,No,No,Electronic check,70.15,No
+9921-ZVRHG,4,High risk,Month-to-month,14,No,No,Electronic check,80.45,Yes
+3426-NIYYL,4,High risk,Month-to-month,15,No,No,Electronic check,51.55,Yes
+3387-VATUS,4,High risk,Month-to-month,5,No,No,Bank transfer (automatic),94.85,Yes
+9093-FPDLG,4,High risk,Month-to-month,11,No,Yes,Electronic check,94.2,No
+4146-SVFUD,4,High risk,Month-to-month,1,No,No,Mailed check,44.6,No
+5226-NOZFC,4,High risk,Month-to-month,26,No,No,Electronic check,85.75,No
+4360-QRAVE,4,High risk,Month-to-month,37,No,No,Electronic check,36.65,No
+1575-KRZZE,4,High risk,Month-to-month,4,Yes,No,Electronic check,55.2,No
+1845-ZLLIG,4,High risk,Month-to-month,1,No,No,Mailed check,50.15,No
+6988-CJEYV,4,High risk,Month-to-month,49,No,No,Electronic check,98.7,No
+5533-NHFRF,4,High risk,Month-to-month,7,No,Yes,Electronic check,44.4,No
+2187-PKZAY,4,High risk,Month-to-month,12,No,No,Bank transfer (automatic),79.95,No
+5696-QURRL,4,High risk,Month-to-month,1,No,No,Mailed check,45.05,Yes
+2141-RRYGO,4,High risk,Month-to-month,4,No,No,Bank transfer (automatic),68.65,Yes
+1777-JYQPJ,4,High risk,Month-to-month,2,No,No,Mailed check,24.3,No
+5052-PNLOS,4,High risk,Month-to-month,3,No,No,Bank transfer (automatic),105.35,Yes
+2386-LAHRK,4,High risk,Month-to-month,1,No,No,Mailed check,53.5,Yes
+6032-IGALN,4,High risk,Month-to-month,1,No,No,Mailed check,25.1,Yes
+8118-LSUEL,4,High risk,Month-to-month,23,No,No,Electronic check,106.4,Yes
+1658-TJVOA,4,High risk,Month-to-month,6,Yes,No,Electronic check,74.1,No
+9747-DDZOS,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),73.5,Yes
+0674-DGMAQ,4,High risk,Month-to-month,32,No,No,Electronic check,93.5,No
+2761-XECQW,4,High risk,Month-to-month,8,No,No,Mailed check,43.35,No
+7508-MYBOG,4,High risk,Month-to-month,14,No,No,Electronic check,86.1,Yes
+9992-RRAMN,4,High risk,Month-to-month,22,No,No,Electronic check,85.1,Yes
+0310-MVLET,4,High risk,Month-to-month,61,No,No,Electronic check,99.15,Yes
+4550-VBOFE,4,High risk,Month-to-month,70,No,No,Electronic check,102.95,Yes
+2309-OSFEU,4,High risk,Month-to-month,10,No,No,Mailed check,33.9,Yes
+2209-XADXF,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),25.25,No
+1891-FZYSA,4,High risk,Month-to-month,69,No,No,Electronic check,89.95,Yes
+6313-GIDIT,4,High risk,Month-to-month,53,No,No,Electronic check,54.45,Yes
+3987-KQDDU,4,High risk,Month-to-month,9,Yes,No,Electronic check,75.6,No
+2845-AFFTX,4,High risk,Month-to-month,41,No,No,Electronic check,99.8,Yes
+7410-YTJIK,4,High risk,Month-to-month,7,No,No,Mailed check,75.45,Yes
+5649-RXQTV,4,High risk,Month-to-month,51,No,No,Electronic check,99.0,No
+6877-TJMBR,4,High risk,Month-to-month,1,No,Yes,Electronic check,84.8,Yes
+2195-ZRVAX,4,High risk,Month-to-month,47,No,No,Electronic check,85.3,Yes
+6100-QQHEB,4,High risk,Month-to-month,17,No,No,Electronic check,92.55,Yes
+2770-NSVDG,4,High risk,Month-to-month,24,No,No,Electronic check,29.1,No
+2674-MIAHT,4,High risk,Month-to-month,4,No,No,Mailed check,80.3,No
+8648-PFRMP,4,High risk,Month-to-month,14,No,No,Electronic check,46.35,No
+2815-CPTUL,4,High risk,Month-to-month,5,No,No,Mailed check,70.25,Yes
+0596-BQCEQ,4,High risk,Month-to-month,62,No,No,Electronic check,100.15,Yes
+8922-LIEGH,4,High risk,Month-to-month,25,No,No,Electronic check,89.7,Yes
+8245-UMPYT,4,High risk,Month-to-month,16,No,No,Electronic check,96.4,Yes
+5186-SAMNZ,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),69.5,Yes
+4277-PVRAN,4,High risk,Month-to-month,8,No,No,Bank transfer (automatic),80.1,Yes
+1740-CSDJP,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),35.25,Yes
+5630-IXDXV,4,High risk,Month-to-month,47,No,No,Electronic check,106.35,No
+7878-JGDKK,4,High risk,Month-to-month,4,No,No,Mailed check,44.55,No
+6127-ISGTU,4,High risk,Month-to-month,16,No,No,Electronic check,84.95,Yes
+0722-SVSFK,4,High risk,Month-to-month,7,No,Yes,Electronic check,100.4,No
+9796-BPKIW,4,High risk,Month-to-month,8,No,No,Credit card (automatic),69.95,No
+1849-RJYIG,4,High risk,Month-to-month,8,Yes,No,Electronic check,60.0,No
+4061-UKJWL,4,High risk,Month-to-month,3,No,No,Mailed check,45.45,No
+0407-BDJKB,4,High risk,Month-to-month,60,No,No,Electronic check,95.75,Yes
+4074-SJFFA,4,High risk,Month-to-month,1,No,No,Mailed check,54.75,Yes
+8433-WXGNA,4,High risk,Month-to-month,2,Yes,No,Electronic check,75.7,Yes
+3707-GNWHM,4,High risk,Month-to-month,1,No,No,Mailed check,74.25,Yes
+3801-HMYNL,4,High risk,Month-to-month,1,No,No,Mailed check,89.15,Yes
+9685-WKZGT,4,High risk,Month-to-month,14,No,No,Electronic check,74.95,Yes
+6022-UGGSO,4,High risk,Month-to-month,32,No,No,Electronic check,74.4,Yes
+5857-TYBCJ,4,High risk,Month-to-month,44,No,No,Electronic check,89.2,No
+5156-UMKOW,4,High risk,Month-to-month,3,No,No,Mailed check,29.65,No
+5780-INQIK,4,High risk,Month-to-month,8,No,Yes,Electronic check,49.4,No
+8384-FZBJK,4,High risk,Month-to-month,57,No,No,Electronic check,100.6,No
+4446-BZKHU,4,High risk,Month-to-month,61,No,No,Electronic check,105.55,Yes
+1666-JXLKU,4,High risk,Month-to-month,37,No,No,Electronic check,100.05,No
+7855-DIWPO,4,High risk,Month-to-month,21,No,No,Electronic check,68.65,No
+5133-POWUA,4,High risk,Month-to-month,1,No,No,Mailed check,45.8,No
+5652-MSDEY,4,High risk,Month-to-month,10,No,No,Mailed check,75.75,No
+4250-FDVOU,4,High risk,Month-to-month,6,Yes,No,Electronic check,56.25,Yes
+3923-CSIHK,4,High risk,Month-to-month,50,No,No,Electronic check,71.05,Yes
+7924-GJZFI,4,High risk,Month-to-month,25,No,No,Electronic check,69.3,No
+5692-FPTAH,4,High risk,Month-to-month,1,No,No,Mailed check,45.4,Yes
+9221-OTIVJ,4,High risk,Month-to-month,14,No,No,Electronic check,104.85,Yes
+1357-MVDOZ,4,High risk,Month-to-month,11,No,No,Bank transfer (automatic),59.65,No
+8481-YYXWG,4,High risk,Month-to-month,5,No,Yes,Electronic check,89.35,Yes
+7994-UYIVZ,4,High risk,Month-to-month,8,No,No,Bank transfer (automatic),85.65,No
+3503-TYDAY,4,High risk,Month-to-month,43,No,No,Electronic check,80.45,No
+4307-KWMXE,4,High risk,Month-to-month,10,No,Yes,Electronic check,35.75,No
+8263-JQAIK,4,High risk,Month-to-month,2,No,No,Mailed check,24.45,Yes
+0567-GGCAC,4,High risk,Month-to-month,7,Yes,No,Electronic check,61.4,No
+7890-VYYWG,4,High risk,Month-to-month,3,No,No,Mailed check,36.45,Yes
+9907-SWKKF,4,High risk,Month-to-month,1,No,No,Mailed check,25.05,Yes
+0396-YCHWO,4,High risk,Month-to-month,36,No,No,Electronic check,95.4,No
+4822-NGOCH,4,High risk,Month-to-month,13,No,No,Electronic check,84.45,Yes
+1432-FPAXX,4,High risk,Month-to-month,29,No,No,Electronic check,30.6,Yes
+3884-HCSWG,4,High risk,Month-to-month,17,No,No,Electronic check,70.0,Yes
+7181-BQYBV,4,High risk,Month-to-month,1,Yes,No,Electronic check,102.45,Yes
+1254-IZEYF,4,High risk,Month-to-month,31,No,No,Electronic check,99.95,Yes
+0587-DMGBH,4,High risk,Month-to-month,8,Yes,No,Electronic check,49.85,Yes
+7636-OWBPG,4,High risk,Month-to-month,12,No,No,Credit card (automatic),29.35,No
+0895-DQHEW,4,High risk,Month-to-month,54,No,No,Electronic check,104.3,Yes
+0585-EGDDA,4,High risk,Month-to-month,40,No,No,Electronic check,80.0,No
+3030-YZADT,4,High risk,Month-to-month,9,No,No,Mailed check,44.95,Yes
+9281-OFDMF,4,High risk,Month-to-month,39,No,No,Electronic check,90.7,No
+2603-HVKCG,4,High risk,Month-to-month,31,No,No,Electronic check,101.4,No
+8393-DLHGA,4,High risk,Month-to-month,25,No,No,Electronic check,95.9,Yes
+3481-JHUZH,4,High risk,Month-to-month,41,No,No,Electronic check,80.25,No
+7250-EQKIY,4,High risk,Month-to-month,1,No,No,Mailed check,50.45,Yes
+5960-MVTUK,4,High risk,Month-to-month,3,No,Yes,Electronic check,29.75,No
+6817-WTYHE,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),44.9,No
+3082-VQXNH,4,High risk,Month-to-month,3,No,No,Credit card (automatic),29.8,No
+4013-UBXWQ,4,High risk,Month-to-month,7,No,Yes,Electronic check,74.65,Yes
+7669-LCRSD,4,High risk,Month-to-month,12,No,No,Mailed check,56.3,No
+7682-AZNDK,4,High risk,Month-to-month,34,No,No,Electronic check,89.85,No
+6772-KSATR,4,High risk,Month-to-month,1,Yes,No,Electronic check,81.7,Yes
+7112-OPOTK,4,High risk,Month-to-month,33,No,No,Electronic check,68.25,Yes
+5402-HTOTQ,4,High risk,Month-to-month,16,No,No,Electronic check,55.3,No
+3665-JATSN,4,High risk,Month-to-month,19,No,No,Electronic check,39.7,No
+8806-EAGWC,4,High risk,Month-to-month,3,No,No,Mailed check,55.15,Yes
+4324-BZCKL,4,High risk,Month-to-month,10,No,No,Mailed check,55.55,No
+3629-ZNKXA,4,High risk,Month-to-month,17,No,No,Electronic check,101.8,No
+2108-YKQTY,4,High risk,Month-to-month,4,No,No,Credit card (automatic),50.7,Yes
+7284-BUYEC,4,High risk,Month-to-month,5,No,No,Credit card (automatic),50.95,No
+1086-LXKFY,4,High risk,Month-to-month,1,No,No,Mailed check,69.1,Yes
+7786-WBJYI,4,High risk,Month-to-month,4,No,No,Bank transfer (automatic),77.95,Yes
+5144-TVGLP,4,High risk,Month-to-month,38,No,No,Electronic check,94.75,No
+9620-ENEJV,4,High risk,Month-to-month,6,No,No,Credit card (automatic),70.55,No
+5498-TXHLF,4,High risk,Month-to-month,34,No,No,Electronic check,87.45,Yes
+6818-DJXAA,4,High risk,Month-to-month,10,No,Yes,Electronic check,91.1,No
+9722-UJOJR,4,High risk,Month-to-month,29,No,No,Electronic check,70.75,Yes
+3787-TRIAL,4,High risk,Month-to-month,21,No,No,Electronic check,26.05,No
+7901-HXJVA,4,High risk,Month-to-month,14,No,No,Electronic check,76.45,No
+2919-HBCJO,4,High risk,Month-to-month,4,No,No,Bank transfer (automatic),76.65,Yes
+9643-AVVWI,4,High risk,Month-to-month,3,No,Yes,Electronic check,80.0,No
+5016-ETTFF,4,High risk,Month-to-month,10,No,No,Mailed check,29.5,Yes
+3866-MDTUB,4,High risk,Month-to-month,2,Yes,No,Electronic check,70.75,Yes
+7586-ZATGZ,4,High risk,Month-to-month,40,No,No,Electronic check,84.9,No
+3318-OSATS,4,High risk,Month-to-month,35,No,No,Electronic check,95.45,Yes
+9050-IKDZA,4,High risk,Month-to-month,2,No,No,Mailed check,81.5,No
+7389-KBFIT,4,High risk,Month-to-month,2,No,No,Mailed check,30.25,No
+7176-WIONM,4,High risk,Month-to-month,12,No,No,Bank transfer (automatic),49.85,No
+1089-HDMKP,4,High risk,Month-to-month,11,No,Yes,Electronic check,54.55,No
+4559-UWIHT,4,High risk,Month-to-month,14,No,No,Electronic check,82.65,No
+0235-KGSLC,4,High risk,Month-to-month,1,No,No,Credit card (automatic),85.55,Yes
+9314-QDMDW,4,High risk,One year,11,No,No,Electronic check,61.25,No
+2884-GBPFB,4,High risk,Month-to-month,35,No,No,Electronic check,70.3,Yes
+4813-HQMGZ,4,High risk,Month-to-month,8,No,Yes,Electronic check,90.25,No
+7377-DMMRI,4,High risk,Month-to-month,2,Yes,No,Electronic check,47.8,Yes
+0151-ONTOV,4,High risk,Month-to-month,1,No,No,Mailed check,70.9,Yes
+0093-EXYQL,4,High risk,Month-to-month,40,No,No,Electronic check,91.55,No
+0015-UOCOJ,4,High risk,Month-to-month,7,Yes,No,Electronic check,48.2,No
+6140-QNRQQ,4,High risk,Month-to-month,1,No,No,Mailed check,71.55,Yes
+2528-HFYZX,4,High risk,Month-to-month,17,No,No,Electronic check,76.45,Yes
+3420-ZDBMA,4,High risk,Month-to-month,5,No,No,Mailed check,71.45,No
+0337-CNPZE,4,High risk,Month-to-month,41,No,No,Electronic check,106.3,Yes
+1513-XNPPH,4,High risk,Month-to-month,12,No,Yes,Electronic check,89.4,Yes
+6015-VVHHE,4,High risk,Month-to-month,5,No,No,Credit card (automatic),83.15,Yes
+1104-FEJAM,4,High risk,Month-to-month,28,No,No,Electronic check,64.4,No
+4094-NSEDU,4,High risk,Month-to-month,21,No,No,Electronic check,94.25,Yes
+2637-FKFSY,4,High risk,Month-to-month,3,No,No,Mailed check,46.1,No
+5103-MHMHY,4,High risk,Month-to-month,1,No,No,Mailed check,45.95,Yes
+2135-DQWAQ,4,High risk,Month-to-month,5,No,No,Mailed check,85.3,No
+7663-RGWBC,4,High risk,Month-to-month,1,No,No,Mailed check,44.15,Yes
+9124-LHCJQ,4,High risk,Month-to-month,1,No,No,Mailed check,85.45,Yes
+4536-PLEQY,4,High risk,Month-to-month,12,No,No,Credit card (automatic),85.05,No
+2235-ZGKPT,4,High risk,Month-to-month,4,No,No,Mailed check,50.85,Yes
+0689-NKYLF,4,High risk,Month-to-month,13,No,No,Electronic check,83.2,Yes
+3658-KIBGF,4,High risk,Month-to-month,1,Yes,No,Electronic check,54.9,Yes
+8276-MQBYC,4,High risk,Month-to-month,51,No,No,Electronic check,97.8,Yes
+7593-XFKDI,4,High risk,Month-to-month,1,No,No,Mailed check,46.3,Yes
+4918-QLLIW,4,High risk,Month-to-month,3,No,No,Credit card (automatic),53.4,Yes
+7056-IMHCC,4,High risk,Month-to-month,53,No,No,Electronic check,101.9,Yes
+9919-KNPOO,4,High risk,Month-to-month,21,No,No,Electronic check,94.3,No
+2430-USGXP,4,High risk,Month-to-month,24,No,No,Electronic check,101.05,Yes
+4450-DLLMH,4,High risk,Month-to-month,2,No,No,Credit card (automatic),71.3,No
+4680-KUTAJ,4,High risk,Month-to-month,11,Yes,No,Electronic check,55.6,No
+2516-VQRRV,4,High risk,Month-to-month,2,No,No,Mailed check,75.45,Yes
+9617-INGJY,4,High risk,Month-to-month,1,No,No,Mailed check,70.6,No
+2612-RANWT,4,High risk,Month-to-month,12,No,No,Bank transfer (automatic),100.15,Yes
+0491-KAPQG,4,High risk,Month-to-month,21,No,No,Electronic check,73.7,No
+6900-PXRMS,4,High risk,Month-to-month,26,No,No,Electronic check,105.75,Yes
+3346-BRMIS,4,High risk,Month-to-month,18,No,No,Electronic check,48.35,Yes
+3209-ZPKFI,4,High risk,Month-to-month,47,No,No,Electronic check,54.25,No
+2933-FILNV,4,High risk,Month-to-month,2,No,No,Mailed check,24.4,Yes
+2722-JMONI,4,High risk,Month-to-month,1,Yes,No,Electronic check,49.55,Yes
+9540-JYROE,4,High risk,Month-to-month,8,No,No,Mailed check,70.1,Yes
+0003-MKNFE,4,High risk,Month-to-month,9,No,No,Mailed check,59.9,No
+0975-VOOVL,4,High risk,Month-to-month,3,No,No,Mailed check,29.2,No
+5955-ERIHD,4,High risk,Month-to-month,18,No,No,Electronic check,94.7,Yes
+8950-MTZNV,4,High risk,Month-to-month,1,No,No,Mailed check,44.95,No
+3834-XUIFC,4,High risk,Month-to-month,7,No,No,Mailed check,85.2,Yes
+9402-ORRAH,4,High risk,Month-to-month,15,No,No,Electronic check,91.5,No
+4840-ORQXB,4,High risk,Month-to-month,56,No,No,Electronic check,104.75,No
+3208-YPIOE,4,High risk,Month-to-month,39,No,No,Electronic check,75.25,Yes
+2254-DLXRI,4,High risk,Month-to-month,1,No,No,Mailed check,79.15,No
+5968-VXZLG,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),46.6,No
+5569-KGJHX,4,High risk,Month-to-month,9,No,No,Bank transfer (automatic),85.35,Yes
+8710-YGLWG,4,High risk,Month-to-month,1,No,No,Mailed check,44.9,No
+7801-KICAO,4,High risk,Month-to-month,18,No,No,Electronic check,74.15,No
+8229-TNIQA,4,High risk,Month-to-month,4,No,No,Mailed check,45.3,Yes
+4465-VDKIQ,4,High risk,Month-to-month,18,No,No,Electronic check,77.8,No
+6221-AVQYL,4,High risk,Month-to-month,2,No,No,Credit card (automatic),73.25,Yes
+1393-IMKZG,4,High risk,Month-to-month,1,No,Yes,Electronic check,95.85,No
+1013-QCWAM,4,High risk,Month-to-month,66,No,No,Electronic check,100.8,No
+6347-DCUIK,4,High risk,Month-to-month,10,No,No,Mailed check,74.15,Yes
+5019-GQVCR,4,High risk,Month-to-month,43,No,No,Electronic check,84.85,No
+4706-AXVKM,4,High risk,Month-to-month,11,No,No,Credit card (automatic),84.8,Yes
+5889-JTMUL,4,High risk,Month-to-month,50,No,No,Electronic check,95.05,Yes
+3746-EUBYR,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),74.6,Yes
+9474-PHLYD,4,High risk,Month-to-month,15,No,No,Electronic check,59.45,Yes
+1379-FRVEB,4,High risk,Month-to-month,15,No,No,Electronic check,91.0,No
+5628-FCGYG,4,High risk,Month-to-month,21,No,No,Electronic check,84.1,No
+7978-DKUQH,4,High risk,Month-to-month,25,No,No,Electronic check,74.6,No
+0524-IAVZO,4,High risk,Month-to-month,30,No,No,Electronic check,85.0,Yes
+7422-WNBTY,4,High risk,Month-to-month,33,No,No,Electronic check,93.35,No
+9779-DPNEJ,4,High risk,Month-to-month,22,No,No,Electronic check,80.15,No
+8819-IMISP,4,High risk,Month-to-month,31,No,No,Electronic check,80.45,No
+5858-EAFCZ,4,High risk,Month-to-month,1,No,No,Mailed check,44.45,No
+5931-FLJJF,4,High risk,Month-to-month,7,No,No,Mailed check,70.1,Yes
+8337-MSSXB,4,High risk,Month-to-month,14,No,No,Electronic check,86.3,Yes
+1302-UHBDD,4,High risk,Month-to-month,20,No,No,Electronic check,89.95,No
+8182-BJDSI,4,High risk,Month-to-month,28,No,No,Electronic check,89.95,Yes
+4021-RQSNY,4,High risk,Month-to-month,29,No,No,Electronic check,98.5,Yes
+9061-TIHDA,4,High risk,Month-to-month,13,No,No,Electronic check,95.25,Yes
+8699-ASUFO,4,High risk,Month-to-month,7,No,No,Mailed check,74.4,Yes
+1895-QTKDO,4,High risk,Month-to-month,1,No,No,Credit card (automatic),43.95,No
+6210-KBBPI,4,High risk,Month-to-month,9,No,No,Credit card (automatic),99.45,Yes
+9643-YBLUR,4,High risk,Month-to-month,9,No,No,Credit card (automatic),69.05,No
+2219-MVUSO,4,High risk,Month-to-month,8,No,No,Mailed check,45.15,Yes
+8914-RBTSB,4,High risk,Month-to-month,31,No,No,Electronic check,93.8,Yes
+6212-ATMLK,4,High risk,Month-to-month,50,No,No,Electronic check,95.7,No
+6331-EWIEB,4,High risk,Month-to-month,20,No,No,Electronic check,85.25,Yes
+8272-ONJLV,4,High risk,One year,12,No,No,Electronic check,95.7,No
+5349-AZPEW,4,High risk,Month-to-month,5,No,No,Mailed check,25.05,No
+2260-USTRB,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),70.2,Yes
+3656-TKRVZ,4,High risk,Month-to-month,3,Yes,No,Electronic check,55.35,Yes
+8623-TMRBY,4,High risk,Month-to-month,51,No,No,Electronic check,84.2,Yes
+1501-SGHBW,4,High risk,Month-to-month,2,No,No,Mailed check,45.85,Yes
+8148-BPLZQ,4,High risk,Month-to-month,34,No,No,Electronic check,49.8,No
+8980-WQFWL,4,High risk,Month-to-month,35,No,No,Electronic check,62.1,No
+1730-ZMAME,4,High risk,Month-to-month,32,No,No,Electronic check,79.5,No
+6080-TCMYC,4,High risk,Month-to-month,40,No,No,Electronic check,81.2,No
+6356-ELRKD,4,High risk,Month-to-month,1,Yes,No,Electronic check,95.6,Yes
+7901-TBKJX,4,High risk,Month-to-month,56,No,No,Electronic check,101.05,No
+1084-UQCHV,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),69.75,Yes
+3753-TSEMP,4,High risk,Month-to-month,15,No,No,Electronic check,88.15,Yes
+8309-IEYJD,4,High risk,Month-to-month,1,No,No,Mailed check,70.6,No
+9172-JITSM,4,High risk,Month-to-month,26,No,No,Electronic check,90.8,Yes
+6298-QDFNH,4,High risk,Month-to-month,22,No,No,Electronic check,79.35,Yes
+6557-BZXLQ,4,High risk,Month-to-month,16,No,No,Electronic check,69.65,No
+2107-FBPTK,4,High risk,Month-to-month,30,No,No,Electronic check,104.1,No
+6651-AZVTJ,4,High risk,Month-to-month,49,No,No,Electronic check,99.8,Yes
+8290-YWKHZ,4,High risk,Month-to-month,32,No,No,Electronic check,93.2,Yes
+2955-BJZHG,4,High risk,Month-to-month,17,No,No,Electronic check,80.85,Yes
+3806-DXQOM,4,High risk,Month-to-month,4,Yes,No,Electronic check,33.65,Yes
+3106-ULWFW,4,High risk,Month-to-month,8,No,No,Credit card (automatic),85.2,Yes
+7483-IQWIB,4,High risk,Month-to-month,37,No,No,Electronic check,92.95,No
+5153-RTHKF,4,High risk,Month-to-month,34,No,No,Electronic check,85.35,No
+6961-VCPMC,4,High risk,Month-to-month,46,No,No,Electronic check,80.4,Yes
+0968-GSIKN,4,High risk,Month-to-month,1,No,No,Mailed check,70.8,Yes
+4633-MKHYU,4,High risk,Month-to-month,9,No,No,Mailed check,88.4,No
+1723-HKXJQ,4,High risk,Month-to-month,42,No,No,Electronic check,101.75,Yes
+4433-JCGCG,4,High risk,Month-to-month,46,No,No,Electronic check,101.0,Yes
+7159-FVYPK,4,High risk,Month-to-month,3,No,No,Bank transfer (automatic),69.15,No
+7579-OOPEC,4,High risk,Month-to-month,2,No,No,Credit card (automatic),50.15,Yes
+1771-OADNZ,4,High risk,Month-to-month,29,No,No,Electronic check,95.9,Yes
+4452-QIIEB,4,High risk,Month-to-month,7,No,No,Mailed check,43.9,No
+8601-QACRS,4,High risk,Month-to-month,5,No,No,Mailed check,50.6,Yes
+4950-BDEUX,4,High risk,Month-to-month,35,No,No,Electronic check,49.2,No
+2391-SOORI,4,High risk,Month-to-month,4,Yes,No,Electronic check,49.35,Yes
+6088-BXMRG,4,High risk,Month-to-month,32,No,No,Electronic check,98.85,No
+3144-AUDBS,4,High risk,Month-to-month,6,No,Yes,Electronic check,49.15,Yes
+7346-MEDWM,4,High risk,Month-to-month,59,No,No,Electronic check,83.25,No
+2103-ZRXFN,4,High risk,Month-to-month,1,No,No,Mailed check,50.75,No
+3536-IQCTX,4,High risk,Month-to-month,32,No,No,Electronic check,85.3,Yes
+4514-GFCFI,4,High risk,Month-to-month,16,No,No,Electronic check,84.75,Yes
+3365-SAIGS,4,High risk,Month-to-month,17,No,No,Electronic check,83.55,No
+3858-VOBET,4,High risk,Month-to-month,23,No,No,Electronic check,74.95,Yes
+7020-OZKXZ,4,High risk,Month-to-month,9,No,No,Credit card (automatic),75.5,No
+7967-HYCDE,4,High risk,Month-to-month,8,No,No,Bank transfer (automatic),70.7,No
+7892-QVYKW,4,High risk,Month-to-month,23,No,No,Electronic check,85.6,No
+5692-ICXLW,4,High risk,Month-to-month,31,No,No,Electronic check,90.7,No
+8260-NGFNY,4,High risk,Month-to-month,1,No,No,Mailed check,25.2,Yes
+1866-RZZQS,4,High risk,Month-to-month,41,No,No,Electronic check,98.4,Yes
+9631-XEYKE,4,High risk,Month-to-month,3,No,No,Bank transfer (automatic),50.4,No
+1469-LBJQJ,4,High risk,Month-to-month,66,No,No,Electronic check,105.2,No
+9136-ALYBR,4,High risk,Month-to-month,1,No,No,Mailed check,24.45,Yes
+7479-NITWS,4,High risk,Month-to-month,7,No,No,Credit card (automatic),89.35,Yes
+8617-ENBDS,4,High risk,Month-to-month,3,No,No,Credit card (automatic),73.6,No
+7554-AKDQF,4,High risk,Month-to-month,6,No,No,Mailed check,45.65,No
+6137-NICCO,4,High risk,Month-to-month,6,No,No,Mailed check,94.05,No
+6402-EJMWF,4,High risk,Month-to-month,4,No,No,Mailed check,55.3,No
+4958-XCBDQ,4,High risk,Month-to-month,35,No,No,Electronic check,101.4,Yes
+6712-OAWRH,4,High risk,Month-to-month,26,No,No,Electronic check,91.25,Yes
+4280-DLSHD,4,High risk,Month-to-month,8,No,No,Mailed check,54.75,No
+8614-VGMMV,4,High risk,Month-to-month,15,No,No,Electronic check,49.1,Yes
+4201-JMNGR,4,High risk,Month-to-month,1,Yes,No,Electronic check,55.8,Yes
+0684-AOSIH,4,High risk,Month-to-month,1,Yes,No,Electronic check,95.0,Yes
+2538-OIMXF,4,High risk,Month-to-month,1,No,No,Mailed check,24.7,No
+8543-MSDMF,4,High risk,Month-to-month,3,Yes,No,Electronic check,77.4,No
+3074-GQWYX,4,High risk,Month-to-month,5,No,No,Bank transfer (automatic),75.9,Yes
+7065-YUNRY,4,High risk,Month-to-month,1,No,No,Mailed check,45.3,Yes
+5989-PGKJB,4,High risk,Month-to-month,16,No,No,Electronic check,86.25,No
+3604-WLABM,4,High risk,Month-to-month,10,No,Yes,Electronic check,54.25,No
+0650-BWOZN,4,High risk,Month-to-month,18,No,No,Electronic check,73.55,No
+8625-AZYZY,4,High risk,Month-to-month,24,No,No,Electronic check,104.65,Yes
+7392-YYPYJ,4,High risk,Month-to-month,22,No,No,Electronic check,100.65,No
+9348-YVOMK,4,High risk,Month-to-month,4,No,No,Credit card (automatic),44.8,No
+8374-XGEJJ,4,High risk,Month-to-month,43,No,No,Electronic check,101.0,Yes
+9169-BSVIN,4,High risk,Month-to-month,12,No,No,Bank transfer (automatic),74.75,No
+4039-HEUNW,4,High risk,Month-to-month,36,No,No,Electronic check,96.5,Yes
+0812-WUPTB,4,High risk,Month-to-month,1,No,No,Mailed check,70.85,Yes
+8805-JNRAZ,4,High risk,Month-to-month,2,No,No,Mailed check,49.2,No
+6615-NGGZJ,4,High risk,Month-to-month,14,No,No,Electronic check,100.55,Yes
+6086-ESGRL,4,High risk,Month-to-month,1,No,No,Credit card (automatic),80.15,Yes
+5816-SCGFC,4,High risk,Month-to-month,7,No,No,Mailed check,51.3,No
+5759-RCVCB,4,High risk,Month-to-month,3,No,No,Credit card (automatic),35.2,Yes
+8938-UMKPI,4,High risk,Month-to-month,47,No,No,Electronic check,106.4,Yes
+0365-BZUWY,4,High risk,Month-to-month,17,No,No,Electronic check,102.55,No
+4817-VYYWS,4,High risk,Month-to-month,30,No,No,Electronic check,100.2,Yes
+5299-SJCZT,4,High risk,Month-to-month,3,No,No,Bank transfer (automatic),101.55,Yes
+2018-PZKMU,4,High risk,Month-to-month,9,No,Yes,Electronic check,103.1,No
+8201-AAXCB,4,High risk,Month-to-month,25,No,No,Electronic check,60.35,No
+0430-IHCDJ,4,High risk,Month-to-month,15,No,No,Electronic check,49.0,No
+5600-KTXFM,4,High risk,Month-to-month,2,No,No,Mailed check,69.95,No
+6319-IEJWJ,4,High risk,Month-to-month,20,No,No,Electronic check,90.2,Yes
+9025-AOMKI,4,High risk,Month-to-month,6,No,No,Bank transfer (automatic),93.55,Yes
+5275-SQEIZ,4,High risk,Month-to-month,1,No,No,Mailed check,80.85,Yes
+7950-XWOVN,4,High risk,Month-to-month,11,No,No,Mailed check,34.7,No
+8104-OSKWT,4,High risk,Month-to-month,12,Yes,No,Electronic check,79.8,No
+8901-HJXTF,4,High risk,Month-to-month,12,No,No,Mailed check,29.2,Yes
+4587-NUKOX,4,High risk,Month-to-month,3,Yes,No,Electronic check,79.1,Yes
+9261-WDCAF,4,High risk,Month-to-month,3,No,No,Mailed check,54.65,No
+7442-YGZFK,4,High risk,Month-to-month,1,No,No,Credit card (automatic),49.8,No
+0420-BWTPW,4,High risk,Month-to-month,8,No,No,Mailed check,25.5,Yes
+5882-CMAZQ,4,High risk,Month-to-month,5,No,Yes,Electronic check,34.25,No
+5356-CSVSQ,4,High risk,Month-to-month,3,No,Yes,Electronic check,64.6,No
+3946-MHCZW,4,High risk,Month-to-month,1,No,No,Mailed check,50.9,Yes
+3669-OYSJI,4,High risk,Month-to-month,1,No,No,Credit card (automatic),46.2,Yes
+4143-HHPMK,4,High risk,Month-to-month,52,No,No,Electronic check,85.35,Yes
+7054-LGEQW,4,High risk,Month-to-month,1,No,No,Mailed check,45.95,Yes
+5423-BHIXO,4,High risk,Month-to-month,32,No,No,Electronic check,54.2,No
+6908-VVYHM,4,High risk,Month-to-month,65,No,No,Electronic check,90.65,No
+3132-TVFDZ,4,High risk,Month-to-month,57,No,No,Electronic check,44.85,Yes
+8286-AFUYI,4,High risk,Month-to-month,1,Yes,No,Electronic check,47.95,No
+8058-DMYRU,4,High risk,Month-to-month,54,No,No,Electronic check,90.05,No
+6704-UTUKK,4,High risk,Month-to-month,29,No,No,Electronic check,45.9,No
+8158-WPEZG,4,High risk,Month-to-month,11,No,Yes,Electronic check,35.65,No
+3961-SXAXY,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),44.05,No
+3566-HJGPK,4,High risk,Month-to-month,1,No,No,Mailed check,45.55,No
+4547-LYTDD,4,High risk,Month-to-month,16,No,No,Electronic check,72.65,Yes
+4193-ORFCL,4,High risk,Month-to-month,1,No,No,Mailed check,45.1,Yes
+1636-NTNCO,4,High risk,Month-to-month,4,No,No,Credit card (automatic),50.95,No
+9281-PKKZE,4,High risk,Month-to-month,46,No,No,Electronic check,43.95,No
+0420-HLGXF,4,High risk,Month-to-month,39,No,No,Electronic check,99.75,No
+7754-IXRMC,4,High risk,Month-to-month,1,No,No,Mailed check,45.35,No
+7421-ZLUPA,4,High risk,Month-to-month,8,No,No,Mailed check,29.25,No
+2920-RNCEZ,4,High risk,Month-to-month,1,No,No,Credit card (automatic),69.95,No
+0432-CAJZV,4,High risk,Month-to-month,3,No,No,Mailed check,90.7,No
+8868-WOZGU,4,High risk,Month-to-month,28,No,No,Electronic check,105.7,Yes
+5655-JSMZM,4,High risk,Month-to-month,49,No,No,Electronic check,96.2,Yes
+7225-CBZPL,4,High risk,Month-to-month,17,No,No,Electronic check,94.8,No
+1329-VHWNP,4,High risk,Month-to-month,7,No,No,Bank transfer (automatic),25.05,No
+2984-MIIZL,4,High risk,Month-to-month,4,No,No,Bank transfer (automatic),74.8,Yes
+5590-YRFJT,4,High risk,Month-to-month,20,No,No,Electronic check,24.45,Yes
+4098-NAUKP,4,High risk,Month-to-month,68,No,No,Electronic check,84.65,No
+4608-LCIMN,4,High risk,Month-to-month,8,No,No,Bank transfer (automatic),44.65,No
+7634-WSWDB,4,High risk,Month-to-month,8,Yes,No,Electronic check,38.5,No
+6986-IXNDM,4,High risk,Month-to-month,14,No,No,Electronic check,92.9,No
+1731-TVIUK,4,High risk,Month-to-month,4,No,Yes,Electronic check,93.5,Yes
+3415-TAILE,4,High risk,Month-to-month,2,No,No,Mailed check,65.7,Yes
+0374-AACSZ,4,High risk,Month-to-month,1,Yes,No,Electronic check,50.15,No
+9054-FOWNV,4,High risk,Month-to-month,22,No,No,Electronic check,88.75,No
+9732-EQMWY,4,High risk,Month-to-month,49,No,No,Electronic check,99.4,No
+8818-DOPVL,4,High risk,Month-to-month,46,No,No,Electronic check,104.45,No
+1226-UDFZR,4,High risk,Month-to-month,2,No,No,Mailed check,49.6,Yes
+8189-XRIKE,4,High risk,Month-to-month,32,No,No,Electronic check,90.95,No
+4123-DVHPH,4,High risk,Month-to-month,9,Yes,No,Electronic check,88.05,No
+3452-GWUIN,4,High risk,Month-to-month,19,No,No,Electronic check,94.95,No
+0531-ZZJWQ,4,High risk,Month-to-month,55,No,No,Electronic check,74.0,No
+0946-CLJTI,4,High risk,Month-to-month,58,No,No,Electronic check,98.7,Yes
+0916-QOFDP,4,High risk,Month-to-month,14,No,No,Electronic check,95.8,No
+0324-BRPCJ,4,High risk,Month-to-month,68,No,No,Electronic check,100.2,Yes
+2675-DHUTR,4,High risk,Month-to-month,58,No,No,Electronic check,98.9,No
+9667-EQRXU,4,High risk,Month-to-month,30,No,No,Electronic check,40.3,Yes
+9522-BNTHX,4,High risk,Month-to-month,34,No,No,Electronic check,56.25,No
+2208-UGTGR,4,High risk,Month-to-month,56,No,No,Electronic check,98.6,No
+7278-CKDNC,4,High risk,Month-to-month,24,No,No,Electronic check,80.5,No
+8450-UYIBU,4,High risk,Month-to-month,35,No,No,Electronic check,39.85,No
+4822-YCXMX,4,High risk,Month-to-month,25,No,No,Electronic check,84.8,Yes
+8687-BAFGU,4,High risk,Month-to-month,1,No,Yes,Electronic check,74.0,No
+3345-PBBFH,4,High risk,Month-to-month,8,No,No,Bank transfer (automatic),49.55,No
+9189-JWSHV,4,High risk,Month-to-month,24,No,No,Electronic check,93.55,Yes
+0576-WNXXC,4,High risk,Month-to-month,27,No,No,Electronic check,95.55,Yes
+9172-ANCRX,4,High risk,Month-to-month,10,Yes,No,Electronic check,98.7,Yes
+6650-VJONK,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),43.85,No
+4816-LXZYW,4,High risk,Month-to-month,23,No,No,Electronic check,79.15,Yes
+9606-PBKBQ,4,High risk,Month-to-month,32,No,No,Electronic check,85.0,Yes
+0817-HSUSE,4,High risk,Month-to-month,1,No,Yes,Electronic check,75.5,No
+4628-CTTLA,4,High risk,Month-to-month,57,No,No,Electronic check,39.3,Yes
+4439-YRNVD,4,High risk,Month-to-month,10,No,Yes,Electronic check,36.25,No
+6834-NXDCA,4,High risk,Month-to-month,13,No,No,Electronic check,23.9,Yes
+5515-RUGKN,4,High risk,Month-to-month,8,No,No,Credit card (automatic),54.75,No
+2081-VEYEH,4,High risk,Month-to-month,3,No,Yes,Electronic check,107.95,No
+6407-UTSLV,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),83.8,No
+5935-FCCNB,4,High risk,Month-to-month,17,No,No,Electronic check,94.2,No
+6311-UEUME,4,High risk,Month-to-month,29,No,No,Electronic check,78.9,Yes
+0793-TWELN,4,High risk,Month-to-month,4,Yes,No,Electronic check,80.15,No
+0999-QXNSA,4,High risk,Month-to-month,7,No,No,Mailed check,45.75,No
+9365-SRSZE,4,High risk,Month-to-month,27,No,No,Electronic check,70.55,No
+2586-CWXVV,4,High risk,Month-to-month,54,No,No,Electronic check,30.4,No
+3096-IZETN,4,High risk,Month-to-month,12,No,No,Bank transfer (automatic),78.1,Yes
+1958-RNRKS,4,High risk,Month-to-month,30,No,No,Electronic check,49.9,No
+8887-IPQNC,4,High risk,Month-to-month,7,No,No,Mailed check,44.25,No
+5318-IXUZF,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),87.15,Yes
+3198-VELRD,4,High risk,Month-to-month,3,No,No,Bank transfer (automatic),84.75,Yes
+8640-SDGKB,4,High risk,Month-to-month,4,No,Yes,Electronic check,74.4,Yes
+6435-SRWBJ,4,High risk,Month-to-month,5,No,Yes,Electronic check,82.75,No
+9821-POOTN,4,High risk,Month-to-month,35,No,No,Electronic check,75.2,Yes
+7733-UDMTP,4,High risk,Month-to-month,57,No,No,Electronic check,55.0,No
+1685-VAYJF,4,High risk,Month-to-month,11,No,No,Credit card (automatic),45.2,No
+4223-WOZCM,4,High risk,Month-to-month,2,No,No,Mailed check,49.95,No
+2720-FVBQP,4,High risk,Month-to-month,6,No,No,Credit card (automatic),48.95,No
+1803-BGNBD,4,High risk,Month-to-month,12,No,Yes,Electronic check,54.3,No
+7156-MHUGY,4,High risk,Month-to-month,13,No,No,Electronic check,90.5,Yes
+5091-HFAZW,4,High risk,Month-to-month,2,Yes,No,Electronic check,91.15,No
+8107-KNCIM,4,High risk,Month-to-month,14,No,No,Electronic check,75.1,No
+4029-HPFVY,4,High risk,Month-to-month,3,No,No,Mailed check,70.3,No
+5108-ADXWO,4,High risk,Month-to-month,11,Yes,No,Electronic check,73.5,Yes
+3066-RRJIO,4,High risk,Month-to-month,1,No,No,Mailed check,69.95,Yes
+8224-DWCKX,4,High risk,Month-to-month,12,No,No,Credit card (automatic),73.3,No
+4553-DVPZG,4,High risk,Month-to-month,62,No,No,Electronic check,101.35,No
+0495-ZBNGW,4,High risk,Month-to-month,5,No,No,Bank transfer (automatic),79.9,Yes
+5934-RMPOV,4,High risk,Month-to-month,22,No,No,Electronic check,84.75,No
+5364-XYIRR,4,High risk,Month-to-month,51,No,No,Electronic check,94.65,Yes
+5405-ZMYXQ,4,High risk,Month-to-month,8,No,No,Credit card (automatic),74.6,No
+5047-LHVLY,4,High risk,Month-to-month,1,No,No,Mailed check,50.15,Yes
+5035-BVCXS,4,High risk,Month-to-month,11,No,No,Mailed check,75.9,No
+6267-DCFFZ,4,High risk,Month-to-month,30,No,No,Electronic check,90.05,No
+2439-LYPMQ,4,High risk,Month-to-month,38,No,No,Electronic check,102.6,No
+2988-PLAHS,4,High risk,One year,3,No,No,Electronic check,69.95,No
+4690-LLKUA,4,High risk,Month-to-month,17,No,No,Electronic check,45.05,Yes
+5651-CPDND,4,High risk,Month-to-month,10,No,No,Mailed check,46.0,No
+6899-PPEEA,4,High risk,Month-to-month,37,No,No,Electronic check,96.55,Yes
+7504-UWHNB,4,High risk,Month-to-month,25,No,No,Electronic check,69.75,No
+2582-FFFZR,4,High risk,Month-to-month,22,No,No,Electronic check,50.6,No
+9851-QXEEQ,4,High risk,Month-to-month,41,No,No,Electronic check,104.7,Yes
+9290-SHCMB,4,High risk,Month-to-month,13,No,No,Electronic check,96.85,No
+3049-NDXFL,4,High risk,Month-to-month,1,No,No,Mailed check,85.8,Yes
+7963-GQRMY,4,High risk,Month-to-month,3,No,No,Mailed check,44.3,Yes
+2277-VWCNI,4,High risk,Month-to-month,4,No,No,Mailed check,48.75,No
+0958-YHXGP,4,High risk,Month-to-month,7,No,No,Mailed check,69.9,No
+1101-SSWAG,4,High risk,Month-to-month,15,No,No,Electronic check,51.1,No
+4013-TLDHQ,4,High risk,Month-to-month,19,No,No,Electronic check,78.25,Yes
+3969-GYXEL,4,High risk,Month-to-month,11,Yes,No,Electronic check,76.4,No
+9208-OLGAQ,4,High risk,Month-to-month,18,No,No,Electronic check,84.95,No
+7734-DBOAI,4,High risk,Month-to-month,1,No,Yes,Electronic check,40.1,Yes
+2091-RFFBA,4,High risk,Month-to-month,31,No,No,Electronic check,73.9,Yes
+3663-MITLP,4,High risk,Month-to-month,15,No,No,Electronic check,101.25,Yes
+8642-GVWRF,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),79.7,Yes
+2057-ZBLPD,4,High risk,Month-to-month,21,No,No,Electronic check,86.5,Yes
+5502-RLUYV,4,High risk,Month-to-month,69,No,No,Electronic check,103.95,Yes
+1307-ATKGB,4,High risk,Month-to-month,24,No,No,Electronic check,89.55,No
+8417-FMLZI,4,High risk,Month-to-month,6,No,No,Credit card (automatic),83.55,Yes
+1792-UXAFY,4,High risk,Month-to-month,17,No,No,Electronic check,89.15,Yes
+7903-CMPEY,4,High risk,Month-to-month,1,Yes,No,Electronic check,80.3,Yes
+6087-MVHJH,4,High risk,Month-to-month,16,No,No,Electronic check,88.45,Yes
+8242-JSVBO,4,High risk,Month-to-month,7,No,No,Bank transfer (automatic),44.65,No
+0515-YPMCW,4,High risk,Month-to-month,1,No,No,Mailed check,70.45,Yes
+8630-FJLIB,4,High risk,Month-to-month,18,No,No,Electronic check,69.8,No
+2672-OJQZP,4,High risk,Month-to-month,1,No,No,Mailed check,44.75,No
+6543-XRMYR,4,High risk,Month-to-month,30,No,No,Electronic check,99.7,Yes
+5219-YIPTK,4,High risk,Month-to-month,33,No,No,Electronic check,104.4,Yes
+5032-MIYKT,4,High risk,Month-to-month,1,No,No,Mailed check,70.7,No
+2154-KVJFF,4,High risk,Month-to-month,15,No,No,Electronic check,79.75,Yes
+9647-ERGBE,4,High risk,Month-to-month,30,No,No,Electronic check,100.05,Yes
+7908-QCBCA,4,High risk,Month-to-month,1,No,No,Mailed check,69.4,Yes
+6178-KFNHS,4,High risk,Month-to-month,12,Yes,No,Electronic check,78.3,Yes
+1264-BYWMS,4,High risk,Month-to-month,55,No,No,Electronic check,96.8,Yes
+8280-MQRQN,4,High risk,Month-to-month,1,No,No,Mailed check,50.45,Yes
+2037-SGXHH,4,High risk,Month-to-month,38,No,No,Electronic check,94.65,Yes
+3178-FESZO,4,High risk,Month-to-month,1,No,No,Credit card (automatic),100.25,Yes
+3292-PBZEJ,4,High risk,Month-to-month,11,No,Yes,Electronic check,111.4,No
+0799-DDIHE,4,High risk,Month-to-month,15,No,No,Electronic check,46.3,No
+2003-CKLOR,4,High risk,Month-to-month,66,No,No,Electronic check,99.5,Yes
+2187-LZGPL,4,High risk,Month-to-month,7,No,No,Credit card (automatic),40.1,Yes
+4597-NUCQV,4,High risk,Month-to-month,24,No,No,Electronic check,101.25,Yes
+3956-MGXOG,4,High risk,Month-to-month,28,No,No,Electronic check,80.6,No
+9518-XXBXE,4,High risk,Month-to-month,10,Yes,No,Electronic check,75.3,No
+4910-AQFFX,4,High risk,Month-to-month,9,No,No,Bank transfer (automatic),79.35,Yes
+9490-DFPMD,4,High risk,Month-to-month,42,No,No,Electronic check,84.65,Yes
+5442-XSDCW,4,High risk,Month-to-month,11,No,No,Bank transfer (automatic),79.5,Yes
+6032-KRXXO,4,High risk,Month-to-month,30,No,No,Electronic check,90.25,Yes
+8017-LXHFA,4,High risk,Month-to-month,23,No,No,Electronic check,94.75,Yes
+6352-TWCAU,4,High risk,Month-to-month,35,No,No,Electronic check,86.45,Yes
+1262-OPMFY,4,High risk,Month-to-month,9,No,No,Bank transfer (automatic),75.75,Yes
+6968-GMKPR,4,High risk,Month-to-month,55,No,No,Electronic check,81.55,No
+1436-ZMJAN,4,High risk,Month-to-month,10,No,No,Credit card (automatic),67.8,No
+8096-LOIST,4,High risk,Month-to-month,19,No,No,Electronic check,56.2,No
+8519-QJGJD,4,High risk,Month-to-month,14,No,No,Electronic check,75.35,Yes
+9809-IMGCQ,4,High risk,Month-to-month,22,No,No,Electronic check,96.7,Yes
+3254-YRILK,4,High risk,Month-to-month,19,No,No,Electronic check,88.2,Yes
+0529-ONKER,4,High risk,Month-to-month,15,No,No,Electronic check,75.65,Yes
+1728-CXQBE,4,High risk,Month-to-month,64,No,No,Electronic check,94.25,No
+1769-GRUIK,4,High risk,Month-to-month,18,No,No,Electronic check,71.1,No
+1092-GANHU,4,High risk,Month-to-month,17,No,No,Electronic check,76.65,Yes
+4238-HFHSN,4,High risk,Month-to-month,61,No,No,Electronic check,82.15,No
+5071-FBJFS,4,High risk,Month-to-month,4,Yes,No,Electronic check,50.3,No
+4237-RLAQD,4,High risk,Month-to-month,1,No,No,Mailed check,45.85,Yes
+3186-BAXNB,4,High risk,Month-to-month,1,No,Yes,Electronic check,91.7,Yes
+0661-XEYAN,4,High risk,Month-to-month,1,No,No,Mailed check,25.8,Yes
+6198-RTPMF,4,High risk,Month-to-month,17,No,No,Electronic check,92.6,No
+7881-EVUAD,4,High risk,Month-to-month,2,Yes,No,Electronic check,42.6,Yes
+9327-QSDED,4,High risk,Month-to-month,8,No,No,Mailed check,43.55,No
+2252-ISRNH,4,High risk,One year,9,No,No,Electronic check,90.35,No
+4547-KQRTM,4,High risk,Month-to-month,10,No,No,Bank transfer (automatic),80.05,Yes
+6377-WHAOX,4,High risk,Month-to-month,60,No,No,Electronic check,106.15,No
+5650-YLIBA,4,High risk,Month-to-month,31,No,No,Electronic check,81.15,No
+6987-XQSJT,4,High risk,Month-to-month,54,No,No,Electronic check,79.5,Yes
+0378-TOVMS,4,High risk,Month-to-month,3,No,Yes,Electronic check,85.8,Yes
+9058-CBREO,4,High risk,Month-to-month,1,No,No,Mailed check,50.55,Yes
+6145-NNPNO,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),44.15,No
+7396-VJUZB,4,High risk,Month-to-month,4,No,No,Mailed check,45.25,No
+8455-HIRAQ,4,High risk,Month-to-month,8,No,No,Mailed check,44.45,No
+7571-YXDAD,4,High risk,Month-to-month,2,No,No,Credit card (automatic),74.9,Yes
+3393-FMZPV,4,High risk,Month-to-month,25,No,No,Electronic check,100.25,Yes
+0311-QYWSS,4,High risk,Month-to-month,6,Yes,No,Electronic check,49.45,No
+4480-QQRHC,4,High risk,Month-to-month,8,No,No,Bank transfer (automatic),74.05,No
+7402-EYFXX,4,High risk,Month-to-month,26,No,No,Electronic check,93.6,No
+9895-VFOXH,4,High risk,Month-to-month,1,No,No,Mailed check,24.4,No
+3006-XIMLN,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),94.2,Yes
+9360-OMDZZ,4,High risk,Month-to-month,24,No,No,Electronic check,94.1,No
+0129-KPTWJ,4,High risk,Month-to-month,72,No,No,Electronic check,94.65,No
+5365-LLFYV,4,High risk,Month-to-month,2,No,No,Mailed check,45.85,No
+5956-YHHRX,4,High risk,Month-to-month,21,No,No,Electronic check,104.35,No
+1928-BXYIV,4,High risk,Month-to-month,1,Yes,No,Electronic check,61.15,No
+4432-ADRLB,4,High risk,Month-to-month,2,No,No,Mailed check,44.65,Yes
+1565-RHDJD,4,High risk,Month-to-month,4,No,No,Bank transfer (automatic),84.05,Yes
+5760-FXFVO,4,High risk,Month-to-month,6,Yes,No,Electronic check,78.95,No
+6595-COKXZ,4,High risk,Month-to-month,1,No,No,Mailed check,44.45,Yes
+0362-ZBZWJ,4,High risk,Month-to-month,36,No,No,Electronic check,84.9,Yes
+1319-YLZJG,4,High risk,Month-to-month,12,Yes,No,Electronic check,84.6,No
+2369-UAPKZ,4,High risk,Month-to-month,5,No,No,Mailed check,104.1,Yes
+6583-KQJLK,4,High risk,Month-to-month,15,No,No,Electronic check,94.65,No
+6116-RFVHN,4,High risk,Month-to-month,34,No,No,Electronic check,100.45,No
+8443-WVPSS,4,High risk,Month-to-month,10,No,Yes,Electronic check,99.85,Yes
+5895-QSXOD,4,High risk,Month-to-month,9,No,No,Mailed check,70.05,No
+6175-IRFIT,4,High risk,Month-to-month,5,No,No,Mailed check,78.75,No
+8854-CCVSQ,4,High risk,Month-to-month,18,No,No,Electronic check,80.65,Yes
+0511-JTEOY,4,High risk,Month-to-month,1,No,No,Mailed check,71.1,Yes
+5216-WASFJ,4,High risk,Month-to-month,31,No,No,Electronic check,84.85,No
+6633-MPWBS,4,High risk,Month-to-month,5,No,Yes,Electronic check,49.2,Yes
+8849-AYPTR,4,High risk,Month-to-month,33,No,No,Electronic check,91.25,No
+4001-TSBTV,4,High risk,Month-to-month,58,No,No,Electronic check,91.55,No
+9314-IJWSQ,4,High risk,Month-to-month,14,No,No,Electronic check,84.8,No
+3473-XIIIT,4,High risk,Month-to-month,16,No,No,Electronic check,100.0,Yes
+1866-OBPNR,4,High risk,Month-to-month,1,No,No,Credit card (automatic),74.6,No
+8205-MQUGY,4,High risk,Month-to-month,12,Yes,No,Electronic check,49.2,No
+7079-QRCBC,4,High risk,Month-to-month,24,No,No,Electronic check,98.75,Yes
+8063-GBATB,4,High risk,Month-to-month,27,No,No,Electronic check,85.25,Yes
+7501-VTYLJ,4,High risk,Month-to-month,2,No,No,Mailed check,51.55,No
+0480-BIXDE,4,High risk,Month-to-month,19,No,No,Electronic check,96.8,No
+5419-CONWX,4,High risk,Month-to-month,4,No,No,Credit card (automatic),99.8,Yes
+6240-EURKS,4,High risk,Month-to-month,18,No,No,Electronic check,35.0,Yes
+7861-UVUFT,4,High risk,Month-to-month,15,No,No,Electronic check,84.3,Yes
+8785-CJSHH,4,High risk,Month-to-month,60,No,No,Electronic check,99.8,No
+5357-TZHPP,4,High risk,Month-to-month,9,No,No,Credit card (automatic),84.4,Yes
+3717-OEAUQ,4,High risk,Month-to-month,2,No,No,Mailed check,70.7,No
+3334-CTHOL,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),49.95,Yes
+4704-ERYFC,4,High risk,Month-to-month,22,No,No,Electronic check,69.25,Yes
+0921-OHLVP,4,High risk,Month-to-month,22,No,No,Electronic check,83.05,No
+7321-PKUYW,4,High risk,Month-to-month,11,No,Yes,Electronic check,90.15,Yes
+2833-SLKDQ,4,High risk,Month-to-month,1,No,No,Mailed check,45.05,Yes
+0680-DFNNY,4,High risk,Month-to-month,15,No,No,Electronic check,101.1,Yes
+7077-XJMET,4,High risk,Month-to-month,12,No,Yes,Electronic check,74.15,No
+6896-SRVYQ,4,High risk,Month-to-month,44,No,No,Electronic check,73.85,No
+0506-LVNGN,4,High risk,Month-to-month,5,No,No,Credit card (automatic),75.55,Yes
+5899-OUVKV,4,High risk,Month-to-month,31,No,No,Electronic check,94.5,No
+5707-ORNDZ,4,High risk,Month-to-month,9,Yes,No,Electronic check,54.55,Yes
+8993-IZEUX,4,High risk,Month-to-month,7,No,No,Bank transfer (automatic),69.15,No
+8696-JKZNU,4,High risk,Month-to-month,37,No,No,Electronic check,76.25,Yes
+5380-AFSSK,4,High risk,Month-to-month,5,No,No,Mailed check,93.9,Yes
+8714-EUHJO,4,High risk,Month-to-month,31,No,No,Electronic check,91.15,Yes
+1112-CUNAO,4,High risk,Month-to-month,15,No,No,Electronic check,89.85,Yes
+5175-AOBHI,4,High risk,Month-to-month,4,No,No,Mailed check,46.0,Yes
+8631-WUXGY,4,High risk,Month-to-month,46,No,No,Electronic check,99.8,No
+7137-RYLPP,4,High risk,Month-to-month,37,No,No,Electronic check,85.7,Yes
+0114-PEGZZ,4,High risk,Month-to-month,33,No,No,Electronic check,107.55,No
+3957-LXOLK,4,High risk,Month-to-month,28,No,No,Electronic check,106.15,Yes
+0899-LIIBW,4,High risk,Month-to-month,34,No,No,Electronic check,100.85,No
+2568-OIADY,4,High risk,Month-to-month,37,No,No,Electronic check,99.5,Yes
+5923-GXUOC,4,High risk,Month-to-month,10,Yes,No,Electronic check,104.4,Yes
+8875-AKBYH,4,High risk,Month-to-month,20,No,No,Electronic check,84.35,No
+3070-DVEYC,4,High risk,Month-to-month,7,No,No,Mailed check,73.75,Yes
+2436-QBZFP,4,High risk,Month-to-month,22,No,No,Electronic check,39.2,No
+8180-AKMJV,4,High risk,Month-to-month,1,No,No,Credit card (automatic),44.55,No
+7537-RBWEA,4,High risk,Month-to-month,1,No,No,Mailed check,25.15,No
+4671-LXRDQ,4,High risk,Month-to-month,2,No,No,Mailed check,45.0,Yes
+9269-CQOOL,4,High risk,Month-to-month,3,No,No,Credit card (automatic),54.7,Yes
+2845-HSJCY,4,High risk,Month-to-month,14,No,No,Electronic check,87.25,Yes
+2625-TRCZQ,4,High risk,Month-to-month,51,No,No,Electronic check,49.65,No
+7993-PYKOF,4,High risk,Month-to-month,8,Yes,No,Electronic check,75.0,Yes
+4647-XXZAM,4,High risk,Month-to-month,6,No,No,Mailed check,45.5,No
+7912-SYRQT,4,High risk,Month-to-month,7,No,No,Bank transfer (automatic),75.1,Yes
+3446-QDSZF,4,High risk,Month-to-month,4,No,No,Credit card (automatic),55.5,No
+3669-LVWZB,4,High risk,Month-to-month,5,No,No,Mailed check,51.0,Yes
+5117-IFGPS,4,High risk,Month-to-month,29,No,No,Electronic check,84.3,No
+7379-FNIUJ,4,High risk,Month-to-month,2,Yes,No,Electronic check,100.2,No
+5884-GCYMI,4,High risk,Month-to-month,1,No,No,Mailed check,69.4,Yes
+3217-FZDMN,4,High risk,Month-to-month,8,No,No,Credit card (automatic),94.45,Yes
+1600-DILPE,4,High risk,Month-to-month,12,No,No,Bank transfer (automatic),45.0,No
+3320-VEOYC,4,High risk,Month-to-month,14,No,No,Electronic check,95.6,No
+6101-IMRMM,4,High risk,Month-to-month,6,No,No,Mailed check,94.5,Yes
+8118-TJAFG,4,High risk,Month-to-month,9,No,Yes,Electronic check,101.5,No
+7480-QNVZJ,4,High risk,Month-to-month,50,No,No,Electronic check,95.7,Yes
+4398-HSCJH,4,High risk,Month-to-month,3,No,Yes,Electronic check,63.6,Yes
+8008-HAWED,4,High risk,Month-to-month,14,No,No,Electronic check,50.75,Yes
+1862-SKORY,4,High risk,Month-to-month,40,No,No,Electronic check,39.3,Yes
+9089-UOWJG,4,High risk,Month-to-month,12,No,No,Credit card (automatic),58.35,No
+8621-MNIHH,4,High risk,Month-to-month,34,No,No,Electronic check,94.25,Yes
+9885-AIBVB,4,High risk,Month-to-month,29,No,No,Electronic check,85.8,No
+8714-CTZJW,4,High risk,Month-to-month,4,No,No,Credit card (automatic),82.85,No
+0196-JTUQI,4,High risk,Month-to-month,9,No,No,Credit card (automatic),75.2,No
+9272-LSVYH,4,High risk,Month-to-month,10,No,No,Mailed check,70.15,No
+3793-MMFUH,4,High risk,Month-to-month,13,No,No,Electronic check,95.05,Yes
+9560-ARGQJ,4,High risk,Month-to-month,16,No,No,Electronic check,81.0,Yes
+2606-RMDHZ,4,High risk,Month-to-month,6,No,No,Credit card (automatic),30.5,Yes
+3955-JBZZM,4,High risk,Month-to-month,20,No,No,Electronic check,78.8,No
+8943-URTMR,4,High risk,Month-to-month,2,No,No,Mailed check,79.65,Yes
+7252-NTGSS,4,High risk,Month-to-month,1,No,No,Mailed check,45.15,No
+6907-NZZIJ,4,High risk,Month-to-month,36,No,No,Electronic check,99.15,Yes
+3744-ZRRDZ,4,High risk,Month-to-month,21,No,No,Electronic check,82.35,Yes
+8485-GJCDN,4,High risk,Month-to-month,5,No,No,Mailed check,69.05,Yes
+8486-AYEQH,4,High risk,Month-to-month,31,No,No,Electronic check,76.05,No
+8878-RYUKI,4,High risk,Month-to-month,52,No,No,Electronic check,59.45,No
+4128-ETESU,4,High risk,Month-to-month,47,No,No,Electronic check,99.7,No
+4625-EWPTF,4,High risk,Month-to-month,8,Yes,No,Electronic check,30.45,Yes
+5980-NOPLP,4,High risk,Month-to-month,44,No,No,Electronic check,96.1,Yes
+6892-XPFPU,4,High risk,Month-to-month,24,No,No,Electronic check,104.25,Yes
+1746-TGTWV,4,High risk,Month-to-month,1,No,No,Credit card (automatic),75.35,No
+5995-SNNEW,4,High risk,Month-to-month,23,No,No,Electronic check,104.45,No
+4879-GZLFH,4,High risk,Month-to-month,42,No,No,Electronic check,92.15,No
+1689-MRZQR,4,High risk,Month-to-month,34,No,No,Electronic check,78.3,Yes
+5565-FILXA,4,High risk,Month-to-month,16,No,No,Electronic check,96.15,Yes
+0319-QZTCO,4,High risk,Month-to-month,3,No,No,Credit card (automatic),58.7,No
+6507-ZJSUR,4,High risk,Month-to-month,23,No,No,Electronic check,90.45,No
+4735-ASGMA,4,High risk,Month-to-month,26,No,No,Electronic check,98.35,Yes
+8010-EZLOU,4,High risk,Month-to-month,15,No,No,Electronic check,80.2,Yes
+3295-YVUSR,4,High risk,Month-to-month,2,No,No,Mailed check,72.6,No
+5439-WIKXB,4,High risk,Month-to-month,41,No,No,Electronic check,94.55,No
+3372-KWFBM,4,High risk,Month-to-month,16,No,No,Electronic check,86.6,Yes
+7831-QGOXH,4,High risk,Month-to-month,18,No,No,Electronic check,85.2,Yes
+6393-WRYZE,4,High risk,Month-to-month,34,No,No,Electronic check,97.65,Yes
+1907-YLNYW,4,High risk,Month-to-month,8,Yes,No,Electronic check,66.7,No
+4030-VPZBD,4,High risk,Month-to-month,2,No,Yes,Electronic check,30.9,Yes
+9992-UJOEL,4,High risk,Month-to-month,2,No,No,Mailed check,50.3,No
+1251-STYSZ,4,High risk,Month-to-month,4,Yes,No,Electronic check,80.25,No
+6260-ONULR,4,High risk,Month-to-month,1,No,No,Mailed check,62.8,No
+8807-ARQET,4,High risk,Month-to-month,41,No,No,Electronic check,40.35,No
+4320-QMLLA,4,High risk,Month-to-month,7,No,No,Mailed check,54.85,No
+5868-CZJDR,4,High risk,Month-to-month,1,No,No,Mailed check,31.35,Yes
+0135-NMXAP,4,High risk,Month-to-month,12,No,No,Bank transfer (automatic),89.75,Yes
+7129-ACFOG,4,High risk,Month-to-month,5,Yes,No,Electronic check,53.8,No
+1641-RQDAY,4,High risk,Month-to-month,32,No,No,Electronic check,100.4,No
+8791-GFXLZ,4,High risk,Month-to-month,12,No,No,Bank transfer (automatic),49.05,No
+8111-SLLHI,4,High risk,Month-to-month,39,No,No,Electronic check,105.65,Yes
+9824-BEMCV,4,High risk,Month-to-month,17,No,No,Electronic check,69.0,Yes
+1373-ORVIZ,4,High risk,Month-to-month,11,No,Yes,Electronic check,66.35,Yes
+3055-MJDSB,4,High risk,Month-to-month,9,No,No,Mailed check,24.6,No
+3165-HDOEW,4,High risk,Month-to-month,1,No,No,Mailed check,45.85,Yes
+0178-SZBHO,4,High risk,Month-to-month,47,No,No,Electronic check,87.2,No
+3916-NRPAP,4,High risk,Month-to-month,3,No,No,Credit card (automatic),85.7,No
+8967-SZQAS,4,High risk,Month-to-month,14,No,No,Electronic check,50.45,No
+4468-KAZHE,4,High risk,Month-to-month,20,No,No,Electronic check,60.0,No
+3001-UNBTL,4,High risk,Month-to-month,29,No,No,Electronic check,103.95,No
+1902-XBTFB,4,High risk,Month-to-month,22,No,No,Electronic check,89.4,Yes
+4282-ACRXS,4,High risk,Month-to-month,38,No,No,Electronic check,24.85,No
+7668-XCFYV,4,High risk,Month-to-month,17,No,No,Electronic check,92.55,No
+6135-OZQVA,4,High risk,Month-to-month,7,Yes,No,Electronic check,53.65,No
+3566-VVORZ,4,High risk,Month-to-month,12,No,No,Bank transfer (automatic),45.9,No
+0947-IDHRQ,4,High risk,Month-to-month,7,No,No,Mailed check,80.3,Yes
+8120-JDCAM,4,High risk,Month-to-month,4,No,No,Mailed check,69.55,No
+6029-WTIPC,4,High risk,Month-to-month,37,No,No,Electronic check,101.1,Yes
+5424-RLQLC,4,High risk,Month-to-month,10,No,No,Mailed check,59.65,No
+2983-ZANRP,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),73.55,Yes
+3589-PPVKW,4,High risk,Month-to-month,9,No,No,Mailed check,44.4,No
+1075-BGWOH,4,High risk,Month-to-month,16,No,No,Electronic check,98.75,Yes
+4299-SIMNS,4,High risk,Month-to-month,9,Yes,No,Electronic check,81.15,No
+5366-IJEQJ,4,High risk,Month-to-month,20,No,No,Electronic check,88.7,Yes
+2080-CAZNM,4,High risk,Month-to-month,41,No,No,Electronic check,104.4,No
+4441-NIHPT,4,High risk,Month-to-month,13,No,No,Electronic check,74.3,Yes
+8999-BOHSE,4,High risk,Month-to-month,11,No,No,Bank transfer (automatic),89.7,Yes
+8824-RWFXJ,4,High risk,Month-to-month,3,No,No,Mailed check,56.15,Yes
+4581-LNWUM,4,High risk,Month-to-month,13,No,No,Electronic check,49.15,No
+7296-PIXQY,4,High risk,Month-to-month,14,No,No,Electronic check,70.2,No
+1271-SJBGZ,4,High risk,Month-to-month,12,No,Yes,Electronic check,43.65,Yes
+2074-GKOWZ,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),89.55,Yes
+6166-ILMNY,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),69.75,Yes
+2982-IHMFT,4,High risk,Month-to-month,1,No,No,Mailed check,74.45,Yes
+3521-SYVOR,4,High risk,Month-to-month,37,No,No,Electronic check,64.75,Yes
+9526-JAWYF,4,High risk,Month-to-month,26,No,No,Electronic check,89.8,Yes
+3235-ETOOB,4,High risk,Month-to-month,8,Yes,No,Electronic check,74.5,Yes
+5647-FXOTP,4,High risk,Month-to-month,60,No,No,Electronic check,105.9,No
+8821-XNHVZ,4,High risk,Month-to-month,1,No,No,Mailed check,80.05,Yes
+0655-RBDUG,4,High risk,Month-to-month,7,No,No,Bank transfer (automatic),98.05,Yes
+1751-NCDLI,4,High risk,Month-to-month,46,No,No,Electronic check,98.85,No
+9095-HFAFX,4,High risk,Month-to-month,5,No,No,Credit card (automatic),81.0,Yes
+5143-EGQFK,4,High risk,Month-to-month,10,No,Yes,Electronic check,29.65,Yes
+4919-IKATY,4,High risk,Month-to-month,5,Yes,No,Electronic check,84.5,Yes
+9637-EIHEQ,4,High risk,Month-to-month,1,No,Yes,Electronic check,50.8,Yes
+8313-KTIHG,4,High risk,Month-to-month,4,No,Yes,Electronic check,61.3,No
+5940-NFXKV,4,High risk,Month-to-month,19,No,No,Electronic check,83.65,Yes
+3143-JQEGI,4,High risk,Month-to-month,13,No,No,Electronic check,88.35,Yes
+3370-GQEAL,4,High risk,Month-to-month,30,No,No,Electronic check,85.45,No
+0927-LCSMG,4,High risk,Month-to-month,7,No,No,Mailed check,74.65,Yes
+2460-NGXBJ,4,High risk,Month-to-month,11,No,No,Credit card (automatic),75.2,No
+3672-YITQD,4,High risk,Month-to-month,36,No,No,Electronic check,84.1,Yes
+9048-JVYVF,4,High risk,Month-to-month,3,No,Yes,Electronic check,69.35,Yes
+9465-RWMXL,4,High risk,Month-to-month,32,No,No,Electronic check,78.9,Yes
+2362-IBOOY,4,High risk,Month-to-month,36,No,No,Electronic check,84.75,Yes
+6143-JQKEA,4,High risk,Month-to-month,10,No,No,Credit card (automatic),45.8,No
+8676-OOQEJ,4,High risk,Month-to-month,4,No,Yes,Electronic check,30.5,No
+6005-OBZPH,4,High risk,Month-to-month,26,No,No,Electronic check,89.15,Yes
+1310-QRITU,4,High risk,Month-to-month,18,No,No,Electronic check,50.3,No
+5228-EXCET,4,High risk,Month-to-month,13,No,No,Electronic check,80.85,Yes
+4998-IKFSE,4,High risk,Month-to-month,30,No,No,Electronic check,100.45,No
+6331-LWDTQ,4,High risk,Month-to-month,10,No,No,Credit card (automatic),72.15,Yes
+1597-FZREH,4,High risk,Month-to-month,2,No,Yes,Electronic check,76.4,Yes
+6424-ELEYH,4,High risk,Month-to-month,3,No,No,Credit card (automatic),74.75,Yes
+9801-GDWGV,4,High risk,Month-to-month,39,No,No,Electronic check,103.45,Yes
+1208-NBVFH,4,High risk,Month-to-month,20,No,No,Electronic check,49.6,No
+6060-DRTNL,4,High risk,Month-to-month,5,No,No,Mailed check,84.85,Yes
+2275-RBYQS,4,High risk,Month-to-month,1,No,No,Mailed check,45.4,No
+7109-MFBYV,4,High risk,Month-to-month,26,No,No,Electronic check,45.45,No
+8660-BUETV,4,High risk,Month-to-month,3,No,No,Mailed check,44.75,No
+7503-ZGUZJ,4,High risk,Month-to-month,1,No,No,Mailed check,84.65,Yes
+8718-PTMEZ,4,High risk,Month-to-month,13,No,No,Electronic check,31.05,Yes
+6142-VSJQO,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),44.35,Yes
+2082-OJVTK,4,High risk,Month-to-month,29,No,No,Electronic check,89.2,Yes
+9700-ISPUP,4,High risk,Month-to-month,10,No,Yes,Electronic check,65.5,No
+5536-SLHPM,4,High risk,Month-to-month,55,No,No,Electronic check,77.75,Yes
+8837-VVWLQ,4,High risk,Month-to-month,8,Yes,No,Electronic check,84.95,Yes
+2696-NARTR,4,High risk,Month-to-month,11,No,Yes,Electronic check,73.85,Yes
+4631-OACRM,4,High risk,Month-to-month,15,No,No,Electronic check,79.4,Yes
+1809-DMJHQ,4,High risk,Month-to-month,5,No,No,Mailed check,46.0,Yes
+3002-WQZWT,4,High risk,Month-to-month,29,No,No,Electronic check,74.2,No
+3097-NNSPB,4,High risk,Month-to-month,2,No,No,Credit card (automatic),49.05,Yes
+4695-VADHF,4,High risk,Month-to-month,18,No,No,Electronic check,57.45,Yes
+3748-FVMZZ,4,High risk,Month-to-month,4,No,Yes,Electronic check,40.05,No
+7460-ITWWP,4,High risk,Month-to-month,45,No,No,Electronic check,86.1,No
+8436-BJUMM,4,High risk,Month-to-month,26,No,No,Electronic check,83.75,Yes
+2604-XVDAM,4,High risk,Month-to-month,12,No,No,Bank transfer (automatic),43.8,No
+3234-VKACU,4,High risk,Month-to-month,2,No,Yes,Electronic check,70.3,No
+1989-PRJHP,4,High risk,Month-to-month,27,No,No,Electronic check,75.5,Yes
+5651-YLPRD,4,High risk,Month-to-month,32,No,No,Electronic check,86.1,No
+9117-SHLZX,4,High risk,Month-to-month,1,No,No,Mailed check,45.7,Yes
+8919-FYFQZ,4,High risk,Month-to-month,44,No,No,Electronic check,30.35,Yes
+6400-BWQKW,4,High risk,Month-to-month,6,Yes,No,Electronic check,79.05,Yes
+0811-GSDTP,4,High risk,Month-to-month,13,No,No,Electronic check,30.15,No
+6680-WKXRZ,4,High risk,Month-to-month,3,No,No,Bank transfer (automatic),74.4,Yes
+7028-DVOIQ,4,High risk,Month-to-month,35,No,No,Electronic check,99.05,Yes
+4208-UFFGW,4,High risk,Month-to-month,2,No,No,Mailed check,44.95,Yes
+3173-NVMPX,4,High risk,Month-to-month,9,No,No,Mailed check,55.3,No
+6923-EFPNL,4,High risk,Month-to-month,4,No,No,Credit card (automatic),51.75,Yes
+2619-WFQWU,4,High risk,Month-to-month,1,No,No,Mailed check,70.15,Yes
+5044-LRQAQ,4,High risk,Month-to-month,7,No,No,Bank transfer (automatic),69.2,No
+0778-NELLA,4,High risk,Month-to-month,9,No,No,Credit card (automatic),34.7,Yes
+3966-HRMZA,4,High risk,Month-to-month,3,No,No,Mailed check,75.05,No
+0139-IVFJG,4,High risk,Month-to-month,2,Yes,No,Electronic check,90.35,No
+8388-FYNPZ,4,High risk,Month-to-month,4,Yes,No,Electronic check,56.75,No
+9432-VOFYX,4,High risk,Month-to-month,17,No,No,Electronic check,70.8,No
+8049-WJCLQ,4,High risk,Month-to-month,10,No,No,Mailed check,60.2,No
+6629-CZTTH,4,High risk,Month-to-month,1,No,No,Mailed check,55.7,Yes
+5364-EVNIB,4,High risk,Month-to-month,13,No,No,Electronic check,79.8,Yes
+6339-DKLMK,4,High risk,Month-to-month,13,No,No,Electronic check,31.65,No
+5087-SUURX,4,High risk,Month-to-month,18,No,No,Electronic check,39.05,Yes
+5982-FPVQN,4,High risk,Month-to-month,37,No,No,Electronic check,95.15,No
+4929-BSTRX,4,High risk,Month-to-month,1,No,No,Mailed check,53.55,Yes
+6542-LWGXJ,4,High risk,Month-to-month,3,No,No,Mailed check,25.0,No
+0601-WZHJF,4,High risk,Month-to-month,14,No,No,Electronic check,46.35,Yes
+0231-LXVAP,4,High risk,Month-to-month,1,No,Yes,Electronic check,75.9,Yes
+2657-ALMWY,4,High risk,Month-to-month,26,No,No,Electronic check,84.95,Yes
+6330-JKLPC,4,High risk,Month-to-month,11,No,No,Bank transfer (automatic),80.5,Yes
+1660-HSOOQ,4,High risk,Month-to-month,1,No,No,Mailed check,49.65,Yes
+0027-KWYKW,4,High risk,Month-to-month,23,No,No,Electronic check,83.75,No
+3799-ISUZQ,4,High risk,Month-to-month,7,No,No,Bank transfer (automatic),69.95,Yes
+3096-GKWEB,4,High risk,Month-to-month,18,No,No,Electronic check,94.75,No
+2371-JQHZZ,4,High risk,Month-to-month,24,No,No,Electronic check,93.0,No
+2824-MYYBN,4,High risk,Month-to-month,37,No,No,Electronic check,95.25,No
+3398-ZOUAA,4,High risk,Month-to-month,21,No,No,Electronic check,69.1,Yes
+9873-MNDKV,4,High risk,Month-to-month,11,No,No,Mailed check,44.65,No
+0378-NHQXU,4,High risk,Month-to-month,17,No,No,Electronic check,88.25,Yes
+4512-ZUIYL,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),70.0,Yes
+7969-AULMZ,4,High risk,Month-to-month,21,No,No,Electronic check,97.35,Yes
+1891-UAWWU,4,High risk,Month-to-month,20,No,No,Electronic check,90.8,Yes
+9840-DVNDC,4,High risk,Month-to-month,6,No,No,Credit card (automatic),80.5,Yes
+0875-CABNR,4,High risk,Month-to-month,10,No,No,Credit card (automatic),84.6,Yes
+4983-CCWMC,4,High risk,Month-to-month,3,No,No,Mailed check,69.6,No
+5057-LCOUI,4,High risk,Month-to-month,39,No,No,Electronic check,50.75,Yes
+0654-HMSHN,4,High risk,Month-to-month,21,No,No,Electronic check,104.4,Yes
+6719-OXYBR,4,High risk,Month-to-month,15,No,No,Electronic check,85.3,No
+7312-XSBAT,4,High risk,Month-to-month,1,Yes,No,Electronic check,49.75,No
+0329-GTIAJ,4,High risk,Month-to-month,3,No,Yes,Electronic check,97.9,Yes
+8042-JVNFH,4,High risk,Month-to-month,1,No,No,Mailed check,71.35,Yes
+5883-GTGVD,4,High risk,Month-to-month,19,No,No,Electronic check,99.95,Yes
+4817-QRJSX,4,High risk,Month-to-month,10,No,No,Credit card (automatic),81.0,Yes
+2398-YPMUR,4,High risk,Month-to-month,13,No,No,Electronic check,70.15,Yes
+9985-MWVIX,4,High risk,Month-to-month,1,No,No,Mailed check,70.15,Yes
+0168-XZKBB,4,High risk,Month-to-month,19,No,No,Electronic check,86.85,No
+7072-MBHEV,4,High risk,Month-to-month,11,No,No,Credit card (automatic),78.1,No
+5382-SOYZL,4,High risk,Month-to-month,22,No,No,Electronic check,95.1,No
+9448-REEVD,4,High risk,Month-to-month,1,No,No,Credit card (automatic),44.7,Yes
+6103-BOCOU,4,High risk,Month-to-month,26,No,No,Electronic check,80.7,No
+4301-VVZKA,4,High risk,Month-to-month,16,No,No,Electronic check,75.4,No
+9625-QSTYE,4,High risk,Month-to-month,13,No,No,Electronic check,81.15,Yes
+5073-WXOYN,4,High risk,Month-to-month,60,No,No,Electronic check,50.8,Yes
+3050-GBUSH,4,High risk,Month-to-month,3,No,No,Credit card (automatic),34.8,No
+9734-YWGEX,4,High risk,Month-to-month,9,No,No,Credit card (automatic),98.3,Yes
+1894-IGFSG,4,High risk,Month-to-month,22,No,No,Electronic check,89.25,Yes
+4718-DHSMV,4,High risk,Month-to-month,11,No,No,Mailed check,35.8,No
+0236-HFWSV,4,High risk,Month-to-month,15,No,No,Electronic check,93.35,Yes
+9505-SQFSW,4,High risk,Month-to-month,3,No,No,Mailed check,40.3,No
+5244-IRFIH,4,High risk,Month-to-month,33,No,No,Electronic check,94.5,Yes
+1216-JWVUX,4,High risk,Month-to-month,25,No,No,Electronic check,75.5,No
+6923-JHPMP,4,High risk,Month-to-month,2,Yes,No,Electronic check,80.45,No
+5138-WVKYJ,4,High risk,Month-to-month,10,Yes,No,Electronic check,98.55,Yes
+0947-MUGVO,4,High risk,Month-to-month,20,No,No,Electronic check,73.65,Yes
+7521-AFHAB,4,High risk,Month-to-month,5,No,No,Mailed check,44.8,No
+4678-DVQEO,4,High risk,Month-to-month,1,No,Yes,Electronic check,52.2,Yes
+4257-GAESD,4,High risk,Month-to-month,6,No,No,Credit card (automatic),45.0,No
+1450-GALXR,4,High risk,Month-to-month,10,No,Yes,Electronic check,98.5,Yes
+4289-DTDKW,4,High risk,Month-to-month,40,No,No,Electronic check,101.3,Yes
+6275-YDUVO,4,High risk,Month-to-month,2,No,No,Mailed check,86.2,Yes
+6683-VLCTZ,4,High risk,Month-to-month,20,No,No,Electronic check,98.55,Yes
+0980-PVMRC,4,High risk,Month-to-month,40,No,No,Electronic check,50.85,No
+7233-DRTRF,4,High risk,Month-to-month,63,No,No,Electronic check,102.4,No
+8066-POXGX,4,High risk,Month-to-month,13,No,No,Electronic check,35.1,Yes
+8695-ARGXZ,4,High risk,Month-to-month,34,No,No,Electronic check,75.55,No
+1626-ERCMM,4,High risk,Month-to-month,20,No,No,Electronic check,94.55,Yes
+3643-AHCFP,4,High risk,Month-to-month,7,No,No,Bank transfer (automatic),95.6,Yes
+2672-TGEFF,4,High risk,Month-to-month,37,No,No,Electronic check,88.8,No
+6982-SSHFK,4,High risk,Month-to-month,1,No,No,Mailed check,44.4,Yes
+9214-EKVXR,4,High risk,Month-to-month,1,No,No,Mailed check,44.0,No
+9507-EXLTT,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),79.35,Yes
+9846-GKXAS,4,High risk,Month-to-month,9,No,No,Bank transfer (automatic),90.8,Yes
+6017-PPLPX,4,High risk,Month-to-month,20,No,No,Electronic check,70.45,Yes
+2905-KFQUV,4,High risk,Month-to-month,2,No,No,Credit card (automatic),70.4,No
+8132-YPVBX,4,High risk,Month-to-month,6,No,No,Mailed check,85.95,No
+9102-IAYHT,4,High risk,Month-to-month,17,No,No,Electronic check,85.45,Yes
+9112-WSNPU,4,High risk,Month-to-month,35,No,No,Electronic check,70.55,No
+9881-VCZEP,4,High risk,Month-to-month,25,No,No,Electronic check,54.1,No
+4523-WXCEF,4,High risk,Month-to-month,59,No,No,Electronic check,101.1,Yes
+8364-TRMMK,4,High risk,Month-to-month,3,No,No,Mailed check,50.65,Yes
+3097-NQYSN,4,High risk,Month-to-month,2,No,No,Mailed check,86.85,Yes
+8654-DHAOW,4,High risk,Month-to-month,2,No,No,Mailed check,54.15,No
+9253-QXKBE,4,High risk,Month-to-month,29,No,No,Electronic check,94.45,Yes
+0356-ERHVT,4,High risk,Month-to-month,11,No,No,Bank transfer (automatic),45.9,No
+7568-PODML,4,High risk,Month-to-month,1,No,No,Mailed check,45.3,Yes
+9355-NPPFS,4,High risk,Month-to-month,26,No,No,Electronic check,78.8,No
+8035-PWSEV,4,High risk,Month-to-month,6,No,Yes,Electronic check,89.25,No
+0011-IGKFF,4,High risk,Month-to-month,13,No,No,Electronic check,98.0,Yes
+8610-WFCJF,4,High risk,Month-to-month,49,No,No,Electronic check,95.6,Yes
+9693-XMUOB,4,High risk,Month-to-month,59,No,No,Electronic check,50.25,No
+4905-JEFDW,4,High risk,One year,11,No,No,Electronic check,41.6,Yes
+6172-FECYY,4,High risk,Month-to-month,49,No,No,Electronic check,84.5,Yes
+7054-ENNGU,4,High risk,Month-to-month,9,No,No,Mailed check,50.85,No
+5271-DBYSJ,4,High risk,Month-to-month,11,No,No,Credit card (automatic),79.15,No
+9912-GVSEQ,4,High risk,Month-to-month,26,No,No,Electronic check,93.85,Yes
+2931-FSOHN,4,High risk,Month-to-month,13,No,No,Electronic check,59.9,No
+3640-PHQXK,4,High risk,Month-to-month,31,No,No,Electronic check,89.9,Yes
+6877-LGWXO,4,High risk,Month-to-month,18,No,No,Electronic check,78.55,Yes
+1965-AKTSX,4,High risk,Month-to-month,14,No,No,Electronic check,78.95,Yes
+0082-LDZUE,4,High risk,Month-to-month,1,No,No,Mailed check,44.3,No
+0856-NAOES,4,High risk,Month-to-month,6,No,No,Mailed check,60.9,No
+1635-FJFCC,4,High risk,Month-to-month,5,No,No,Credit card (automatic),44.05,No
+3570-YUEKJ,4,High risk,Month-to-month,42,No,No,Electronic check,49.55,No
+6859-RKMZJ,4,High risk,Month-to-month,11,No,No,Bank transfer (automatic),55.05,No
+5167-GBFRE,4,High risk,Month-to-month,4,No,No,Bank transfer (automatic),25.2,Yes
+4853-OITSN,4,High risk,Month-to-month,5,Yes,No,Electronic check,89.15,No
+1522-VVDMG,4,High risk,Month-to-month,7,No,Yes,Electronic check,89.75,Yes
+0212-ISBBF,4,High risk,Month-to-month,22,No,No,Electronic check,50.35,No
+9185-TQCVP,4,High risk,Month-to-month,14,No,No,Electronic check,85.15,Yes
+5650-VDUDS,4,High risk,Month-to-month,4,No,No,Mailed check,24.25,Yes
+8095-WANWK,4,High risk,Month-to-month,10,No,No,Mailed check,45.25,No
+2800-VEQXM,4,High risk,Month-to-month,3,No,No,Mailed check,74.75,No
+4059-IIEBK,4,High risk,Month-to-month,7,No,No,Bank transfer (automatic),78.55,No
+4881-JVQOD,4,High risk,Month-to-month,10,No,No,Bank transfer (automatic),34.55,No
+5016-IBERQ,4,High risk,Month-to-month,23,No,No,Electronic check,84.25,No
+7207-RMRDB,4,High risk,Month-to-month,65,No,No,Electronic check,105.5,Yes
+4580-TMHJU,4,High risk,Month-to-month,43,No,No,Electronic check,56.15,Yes
+3276-HDUEG,4,High risk,Month-to-month,1,No,No,Mailed check,75.05,Yes
+0823-HSCDJ,4,High risk,Month-to-month,52,No,No,Electronic check,49.15,Yes
+5760-IFJOZ,4,High risk,Month-to-month,3,No,No,Mailed check,107.95,No
+8040-MNRTF,4,High risk,Month-to-month,1,No,No,Mailed check,71.1,No
+1536-HBSWP,4,High risk,Month-to-month,1,No,Yes,Electronic check,49.9,No
+0887-HJGAR,4,High risk,Month-to-month,1,No,No,Mailed check,45.7,Yes
+9576-ANLXO,4,High risk,Month-to-month,3,No,No,Bank transfer (automatic),69.55,Yes
+2024-BASKD,4,High risk,Month-to-month,1,No,No,Mailed check,74.6,Yes
+4367-NHWMM,4,High risk,Month-to-month,1,No,No,Mailed check,24.9,No
+6646-VRFOL,4,High risk,Month-to-month,53,No,No,Electronic check,103.85,Yes
+0067-DKWBL,4,High risk,Month-to-month,2,Yes,No,Electronic check,49.25,Yes
+2276-YDAVZ,4,High risk,Month-to-month,3,No,No,Credit card (automatic),75.1,Yes
+9450-TRJUU,4,High risk,Month-to-month,35,No,No,Electronic check,83.15,No
+1766-GKNMI,4,High risk,Month-to-month,29,No,No,Electronic check,84.9,No
+1456-TWCGB,4,High risk,Month-to-month,4,No,No,Mailed check,49.25,No
+3859-CVCET,4,High risk,Month-to-month,4,No,No,Mailed check,45.65,Yes
+4482-FTFFX,4,High risk,Month-to-month,5,No,Yes,Electronic check,56.15,No
+5095-AESKG,4,High risk,Month-to-month,3,No,No,Credit card (automatic),91.5,Yes
+9090-SGQXL,4,High risk,Month-to-month,68,No,No,Electronic check,105.3,Yes
+6595-YGXIT,4,High risk,Month-to-month,25,No,No,Electronic check,88.95,Yes
+0519-XUZJU,4,High risk,Month-to-month,1,No,No,Mailed check,70.75,Yes
+6338-AVWCY,4,High risk,Month-to-month,3,No,No,Mailed check,40.15,Yes
+2959-FENLU,4,High risk,Month-to-month,9,No,No,Credit card (automatic),85.3,No
+1472-TNCWL,4,High risk,Month-to-month,36,No,No,Electronic check,94.7,No
+4109-CYRBD,4,High risk,Month-to-month,29,No,No,Electronic check,51.6,No
+8397-MVTAZ,4,High risk,Month-to-month,34,No,No,Electronic check,100.05,Yes
+2782-LFZVW,4,High risk,Month-to-month,11,No,No,Mailed check,58.95,No
+1342-JPNKI,4,High risk,Month-to-month,10,No,No,Bank transfer (automatic),86.05,Yes
+0388-EOPEX,4,High risk,Month-to-month,2,Yes,No,Electronic check,74.4,Yes
+5609-CEBID,4,High risk,Month-to-month,20,No,No,Electronic check,94.1,Yes
+8981-FJGLA,4,High risk,Month-to-month,11,No,No,Mailed check,78.0,No
+7218-HKQFK,4,High risk,Month-to-month,2,No,Yes,Electronic check,94.2,Yes
+3258-SANFR,4,High risk,Month-to-month,6,No,No,Credit card (automatic),44.7,No
+3982-XWFZQ,4,High risk,Month-to-month,42,No,No,Electronic check,50.25,Yes
+6905-NIQIN,4,High risk,Month-to-month,1,No,No,Mailed check,50.65,Yes
+5167-ZFFMM,4,High risk,Month-to-month,1,No,No,Credit card (automatic),90.85,Yes
+3716-UVSPD,4,High risk,Month-to-month,1,No,Yes,Electronic check,49.3,No
+0939-YAPAF,4,High risk,Month-to-month,35,No,No,Electronic check,100.25,Yes
+9244-ZVAPM,4,High risk,Month-to-month,1,No,No,Mailed check,45.6,No
+6464-KEXXH,4,High risk,Month-to-month,8,No,No,Credit card (automatic),25.25,No
+6458-CYIDZ,4,High risk,Month-to-month,5,Yes,No,Electronic check,80.7,No
+4439-JMPMT,4,High risk,Month-to-month,5,No,Yes,Electronic check,85.75,Yes
+3427-GGZZI,4,High risk,Month-to-month,19,No,No,Electronic check,89.1,No
+4847-QNOKA,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),44.9,Yes
+0475-RIJEP,4,High risk,Month-to-month,43,No,No,Electronic check,77.85,Yes
+4226-KKDON,4,High risk,Month-to-month,8,No,Yes,Electronic check,66.65,No
+3317-VLGQT,4,High risk,Month-to-month,14,No,No,Electronic check,78.1,No
+9638-JIQYA,4,High risk,Month-to-month,2,No,No,Credit card (automatic),24.9,No
+2325-NBPZG,4,High risk,Month-to-month,3,Yes,No,Electronic check,74.55,No
+1496-GGSUK,4,High risk,Month-to-month,1,No,No,Mailed check,25.7,Yes
+2842-JTCCU,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),46.05,Yes
+3296-SILRA,4,High risk,Month-to-month,1,No,No,Mailed check,76.4,Yes
+6328-ZPBGN,4,High risk,Month-to-month,11,No,No,Bank transfer (automatic),95.15,Yes
+8495-PRWFH,4,High risk,Month-to-month,42,No,No,Electronic check,55.65,No
+0439-IFYUN,4,High risk,Month-to-month,18,No,No,Electronic check,74.7,No
+8111-RKSPX,4,High risk,Month-to-month,4,No,No,Bank transfer (automatic),72.2,Yes
+3808-HFKDE,4,High risk,Month-to-month,20,No,No,Electronic check,44.35,No
+0256-LTHVJ,4,High risk,Month-to-month,28,No,No,Electronic check,81.05,Yes
+8313-NDOIA,4,High risk,Month-to-month,24,No,No,Electronic check,104.15,No
+4640-UHDOS,4,High risk,Month-to-month,13,No,No,Electronic check,55.95,Yes
+1304-BCCFO,4,High risk,Month-to-month,9,No,No,Mailed check,70.05,No
+5605-IYGFG,4,High risk,Month-to-month,7,No,No,Bank transfer (automatic),69.85,No
+2181-UAESM,4,High risk,Month-to-month,2,Yes,No,Electronic check,53.45,No
+2957-LOLHO,4,High risk,Month-to-month,12,No,No,Bank transfer (automatic),45.4,Yes
+6048-QBXKL,4,High risk,Month-to-month,2,No,No,Credit card (automatic),56.55,No
+6856-RAURS,4,High risk,Month-to-month,2,No,No,Mailed check,74.9,No
+2985-FMWYF,4,High risk,Month-to-month,23,No,No,Electronic check,93.5,No
+3223-WZWJM,4,High risk,Month-to-month,26,No,No,Electronic check,83.95,Yes
+7872-RDDLZ,4,High risk,Month-to-month,67,No,No,Electronic check,54.9,No
+2754-XBHTB,4,High risk,Month-to-month,9,No,No,Bank transfer (automatic),77.65,Yes
+3751-KTZEL,4,High risk,Month-to-month,1,No,No,Mailed check,35.05,Yes
+3278-FSIXX,4,High risk,Month-to-month,2,No,No,Mailed check,45.25,No
+9894-EZEWG,4,High risk,Month-to-month,1,No,No,Credit card (automatic),74.3,Yes
+0940-OUQEC,4,High risk,Month-to-month,10,No,No,Bank transfer (automatic),80.7,Yes
+2378-VTKDH,4,High risk,Month-to-month,65,No,No,Electronic check,104.35,No
+3999-WRNGR,4,High risk,Month-to-month,60,No,No,Electronic check,49.75,No
+8873-GLDMH,4,High risk,Month-to-month,6,No,No,Mailed check,73.85,No
+5022-JNQEQ,4,High risk,Month-to-month,9,No,Yes,Electronic check,75.85,No
+8647-SDTWQ,4,High risk,Month-to-month,57,No,No,Electronic check,74.3,No
+3384-CTMSF,4,High risk,Month-to-month,47,No,No,Electronic check,104.1,No
+4636-QRJKY,4,High risk,Month-to-month,6,No,Yes,Electronic check,80.5,Yes
+2359-KMGLI,4,High risk,Month-to-month,24,No,No,Electronic check,80.25,Yes
+0306-JAELE,4,High risk,Month-to-month,5,No,Yes,Electronic check,96.1,Yes
+4612-SSVHJ,4,High risk,Month-to-month,20,No,No,Electronic check,81.45,No
+9094-AZPHK,4,High risk,Month-to-month,15,No,No,Electronic check,100.15,No
+4009-ALQFH,4,High risk,Month-to-month,25,No,No,Electronic check,99.5,Yes
+5222-IMUKT,4,High risk,Month-to-month,32,No,No,Electronic check,91.05,No
+8778-LMWTJ,4,High risk,Month-to-month,9,Yes,No,Electronic check,74.85,No
+2809-ZMYOQ,4,High risk,Month-to-month,32,No,No,Electronic check,101.35,No
+5339-PXDVH,4,High risk,Month-to-month,4,Yes,No,Electronic check,90.65,No
+8634-MPHTR,4,High risk,Month-to-month,47,No,No,Electronic check,100.05,Yes
+1226-IENZN,4,High risk,Month-to-month,16,No,No,Electronic check,78.75,No
+1465-VINDH,4,High risk,Month-to-month,10,No,No,Credit card (automatic),102.1,Yes
+3411-WLRSQ,4,High risk,Month-to-month,3,No,No,Bank transfer (automatic),74.6,No
+0818-OCPZO,4,High risk,Month-to-month,27,No,No,Electronic check,81.45,Yes
+9696-RMYBA,4,High risk,Month-to-month,5,No,No,Mailed check,80.1,No
+4062-HBMOS,4,High risk,Month-to-month,52,No,No,Electronic check,103.05,No
+5889-LFOLL,4,High risk,Month-to-month,13,No,No,Electronic check,84.6,Yes
+2478-EEWWM,4,High risk,Month-to-month,59,No,No,Electronic check,44.3,No
+9644-UMGQA,4,High risk,Month-to-month,6,Yes,No,Electronic check,49.15,No
+4351-QLCSU,4,High risk,Month-to-month,1,No,No,Credit card (automatic),55.0,Yes
+9389-ACWBI,4,High risk,Month-to-month,5,No,No,Credit card (automatic),69.95,No
+2101-RANCD,4,High risk,Month-to-month,55,No,No,Electronic check,73.1,No
+2079-FBMZK,4,High risk,Month-to-month,6,No,No,Mailed check,69.25,Yes
+0219-YTZUE,4,High risk,Month-to-month,4,No,No,Bank transfer (automatic),84.8,Yes
+4572-DVCGN,4,High risk,Month-to-month,10,No,No,Bank transfer (automatic),80.25,Yes
+1010-DIAUQ,4,High risk,Month-to-month,5,No,No,Bank transfer (automatic),96.5,Yes
+6158-HDPXZ,4,High risk,Month-to-month,1,No,No,Mailed check,25.35,No
+4012-ZTHBR,4,High risk,Month-to-month,21,No,No,Electronic check,44.95,No
+8708-XPXHZ,4,High risk,Month-to-month,42,No,No,Electronic check,94.2,Yes
+1353-LJWEM,4,High risk,Month-to-month,11,No,Yes,Electronic check,60.9,No
+3644-QXEHN,4,High risk,Month-to-month,13,No,No,Electronic check,97.0,No
+1910-FMXJM,4,High risk,Month-to-month,36,No,No,Electronic check,80.4,No
+7752-XUSCI,4,High risk,Month-to-month,60,No,No,Electronic check,105.9,Yes
+4110-PFEUZ,4,High risk,Month-to-month,1,No,No,Mailed check,69.55,Yes
+0533-BNWKF,4,High risk,Month-to-month,55,No,No,Electronic check,85.45,Yes
+3951-NJCVI,4,High risk,Month-to-month,42,No,No,Electronic check,95.05,No
+5233-AOZUF,4,High risk,Month-to-month,29,No,No,Electronic check,74.95,No
+0578-SKVMF,4,High risk,Month-to-month,22,No,No,Electronic check,83.3,Yes
+5564-NEMQO,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),75.3,Yes
+7534-BFESC,4,High risk,Month-to-month,24,No,No,Electronic check,76.1,Yes
+6851-WEFYX,4,High risk,Month-to-month,35,No,No,Electronic check,100.8,No
+2985-JUUBZ,4,High risk,Month-to-month,40,No,No,Electronic check,74.55,No
+7529-ZDFXI,4,High risk,Month-to-month,57,No,No,Electronic check,89.85,No
+6366-ZGQGL,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),24.8,Yes
+5940-AHUHD,4,High risk,Month-to-month,1,No,No,Mailed check,70.6,Yes
+6432-TWQLB,4,High risk,Month-to-month,5,No,Yes,Electronic check,85.4,Yes
+4484-GLZOU,4,High risk,Month-to-month,52,No,No,Electronic check,105.05,Yes
+1343-EHPYB,4,High risk,Month-to-month,63,No,No,Electronic check,103.4,Yes
+6243-OZGFH,4,High risk,Month-to-month,23,No,No,Electronic check,44.95,No
+8266-VBFQL,4,High risk,Month-to-month,4,No,Yes,Electronic check,90.4,No
+0265-EDXBD,4,High risk,Month-to-month,32,No,No,Electronic check,74.9,Yes
+3167-SNQPL,4,High risk,Month-to-month,38,No,No,Electronic check,101.15,No
+2840-XANRC,4,High risk,Month-to-month,24,No,No,Electronic check,93.15,Yes
+5701-YVSVF,4,High risk,Month-to-month,11,No,Yes,Electronic check,82.9,No
+3580-REOAC,4,High risk,Month-to-month,10,No,No,Credit card (automatic),44.85,Yes
+7235-NXZCP,4,High risk,Month-to-month,2,No,No,Mailed check,74.85,Yes
+3439-GVUSX,4,High risk,Month-to-month,1,No,No,Mailed check,24.4,No
+5712-PTIWW,4,High risk,Month-to-month,2,No,Yes,Electronic check,79.85,Yes
+1518-VOWAV,4,High risk,Month-to-month,9,Yes,No,Electronic check,74.65,Yes
+1875-QIVME,4,High risk,Month-to-month,2,No,Yes,Electronic check,104.4,Yes
+6317-YPKDH,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),29.95,Yes
+5697-GOMBF,4,High risk,Month-to-month,28,No,No,Electronic check,35.9,No
+2868-SNELZ,4,High risk,Month-to-month,2,No,No,Mailed check,80.6,Yes
+1062-LHZOD,4,High risk,Month-to-month,1,No,No,Mailed check,69.9,Yes
+9600-NAXZN,4,High risk,Month-to-month,43,No,No,Electronic check,101.4,Yes
+4662-EKDPQ,4,High risk,Month-to-month,2,No,No,Bank transfer (automatic),62.05,Yes
+8709-KRDVL,4,High risk,Month-to-month,33,No,No,Electronic check,100.0,No
+3621-CEOVK,4,High risk,Month-to-month,14,No,No,Electronic check,100.2,Yes
+5832-XKAES,4,High risk,Month-to-month,2,No,No,Credit card (automatic),69.8,Yes
+0023-XUOPT,4,High risk,Month-to-month,13,No,No,Electronic check,94.1,Yes
+7551-DACSP,4,High risk,Month-to-month,6,No,No,Mailed check,55.3,Yes
+8108-UXRQN,4,High risk,Month-to-month,11,Yes,No,Electronic check,50.55,No
+4929-XIHVW,4,High risk,Month-to-month,2,No,No,Credit card (automatic),95.5,No
+3413-BMNZE,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),45.25,No
+5380-WJKOV,4,High risk,Month-to-month,34,No,No,Electronic check,106.35,Yes
+8168-UQWWF,4,High risk,Month-to-month,11,No,No,Bank transfer (automatic),97.85,Yes
+3714-NTNFO,4,High risk,Month-to-month,49,No,No,Electronic check,84.5,No
+9398-MMQTO,4,High risk,Month-to-month,3,No,No,Credit card (automatic),74.45,No
+1980-KXVPM,4,High risk,Month-to-month,3,No,No,Credit card (automatic),75.05,Yes
+6180-YBIQI,4,High risk,Month-to-month,5,No,No,Mailed check,24.3,No
+5712-AHQNN,4,High risk,Month-to-month,43,No,No,Electronic check,91.65,No
+4846-WHAFZ,4,High risk,Month-to-month,37,No,No,Electronic check,76.5,Yes
+8012-SOUDQ,4,High risk,Month-to-month,43,No,No,Electronic check,90.25,No
+7495-OOKFY,4,High risk,Month-to-month,8,No,No,Credit card (automatic),80.65,Yes
+1658-BYGOY,4,High risk,Month-to-month,18,No,No,Electronic check,95.45,Yes
+0434-CSFON,4,High risk,Month-to-month,47,No,No,Electronic check,100.5,No
+5122-CYFXA,4,High risk,Month-to-month,3,No,Yes,Electronic check,75.3,No
+5299-RULOA,4,High risk,Month-to-month,10,Yes,No,Electronic check,100.25,Yes
+4412-YLTKF,4,High risk,Month-to-month,27,No,No,Electronic check,78.05,Yes
+2876-GZYZC,4,High risk,Month-to-month,13,No,No,Electronic check,85.95,No
+9191-MYQKX,4,High risk,Month-to-month,7,No,No,Bank transfer (automatic),75.15,Yes
+4445-ZJNMU,4,High risk,Month-to-month,9,No,No,Credit card (automatic),99.3,No
+2424-WVHPL,4,High risk,Month-to-month,1,No,Yes,Electronic check,74.7,No
+8637-XJIVR,4,High risk,Month-to-month,12,Yes,No,Electronic check,78.95,Yes
+4598-XLKNJ,4,High risk,Month-to-month,25,No,No,Electronic check,98.5,Yes
+8167-GJLRN,4,High risk,Month-to-month,3,No,Yes,Electronic check,30.4,No
+7841-TZDMQ,4,High risk,Month-to-month,2,No,No,Credit card (automatic),46.0,Yes
+3780-YVMFA,4,High risk,Month-to-month,8,No,Yes,Electronic check,68.55,No
+3874-EQOEP,4,High risk,Month-to-month,7,No,No,Mailed check,95.0,Yes
+3376-BMGFE,4,High risk,Month-to-month,4,No,No,Bank transfer (automatic),70.9,Yes
+3445-HXXGF,4,High risk,Month-to-month,58,No,No,Electronic check,45.3,Yes
+7895-VONWT,4,High risk,Month-to-month,25,No,No,Electronic check,48.25,No
+3071-VBYPO,4,High risk,Month-to-month,3,Yes,No,Electronic check,89.85,No
+5916-QEWPT,4,High risk,Month-to-month,2,No,No,Credit card (automatic),69.0,No
+1930-WNXSB,4,High risk,Month-to-month,58,No,No,Electronic check,92.85,No
+2685-SREOM,4,High risk,Month-to-month,25,No,No,Electronic check,89.1,Yes
+5022-KVDQT,4,High risk,Month-to-month,27,No,No,Electronic check,81.3,No
+8361-LTMKD,4,High risk,Month-to-month,4,No,No,Mailed check,74.4,Yes
+3550-SAHFP,4,High risk,Month-to-month,33,No,No,Electronic check,83.35,Yes
+4873-ILOLJ,4,High risk,Month-to-month,24,No,No,Electronic check,90.35,Yes
+2265-CYWIV,4,High risk,Month-to-month,4,Yes,No,Electronic check,99.6,Yes
+4459-BBGHE,4,High risk,Month-to-month,30,No,No,Electronic check,44.5,No
+7142-HVGBG,4,High risk,Month-to-month,43,No,No,Electronic check,103.0,Yes
+1195-OIYEJ,4,High risk,Month-to-month,13,No,No,Electronic check,91.1,Yes
+4501-EQDRN,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),69.7,Yes
+7603-USHJS,4,High risk,Month-to-month,12,No,No,Credit card (automatic),73.75,Yes
+7853-OETYL,4,High risk,Month-to-month,4,Yes,No,Electronic check,29.05,No
+6127-IYJOZ,4,High risk,Month-to-month,1,No,No,Mailed check,45.85,No
+6618-RYATB,4,High risk,Month-to-month,1,No,No,Mailed check,79.55,Yes
+3585-ISXZP,4,High risk,Month-to-month,8,No,No,Bank transfer (automatic),95.65,Yes
+1450-SKCVI,4,High risk,Month-to-month,56,No,No,Electronic check,73.85,Yes
+5570-PTWEH,4,High risk,Month-to-month,3,No,No,Credit card (automatic),75.15,Yes
+0463-ZSDNT,4,High risk,Month-to-month,10,No,No,Bank transfer (automatic),56.75,No
+5948-UJZLF,4,High risk,Month-to-month,2,No,No,Mailed check,49.25,No
+6467-CHFZW,4,High risk,Month-to-month,47,No,No,Electronic check,99.35,Yes
+3085-QUOZK,4,High risk,Month-to-month,1,No,No,Mailed check,43.95,Yes
+3926-CUQZX,4,High risk,Month-to-month,1,No,No,Bank transfer (automatic),45.1,Yes
+7703-ZEKEF,4,High risk,Month-to-month,23,No,No,Electronic check,81.0,Yes
+9053-EJUNL,4,High risk,Month-to-month,41,No,No,Electronic check,89.2,No
+3914-FDRHP,4,High risk,Month-to-month,9,No,Yes,Electronic check,86.25,No
+4690-PKDQG,4,High risk,Month-to-month,42,No,No,Electronic check,95.55,No
+9547-ITEFG,4,High risk,Month-to-month,9,No,No,Credit card (automatic),102.6,No
+8739-WWKDU,4,High risk,Month-to-month,25,No,No,Electronic check,89.5,Yes
+5351-QESIO,4,High risk,Month-to-month,1,No,No,Mailed check,24.2,No
+5568-DMXZS,4,High risk,Month-to-month,8,No,Yes,Electronic check,65.45,No
